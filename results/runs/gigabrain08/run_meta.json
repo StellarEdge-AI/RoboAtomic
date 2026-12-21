@@ -1,0 +1,8 @@
+{
+  "model_name": "gigabrain08",
+  "display_name": "GigaBrain-0.8",
+  "checkpoint": "gigabrain-0.8-wam",
+  "benchmark": "roboatomic-1.0",
+  "prompt_mode": "full",
+  "replan_steps": 16
+}

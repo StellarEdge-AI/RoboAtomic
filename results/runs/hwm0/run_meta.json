@@ -1,0 +1,8 @@
+{
+  "model_name": "hwm0",
+  "display_name": "HWM-0",
+  "checkpoint": "hwm-0-preview-robodojo",
+  "benchmark": "roboatomic-1.0",
+  "prompt_mode": "full",
+  "replan_steps": 16
+}

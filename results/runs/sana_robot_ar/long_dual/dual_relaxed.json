@@ -1,0 +1,511 @@
+{
+  "n_cases": 50,
+  "overall": {
+    "n": 50,
+    "scored": 50,
+    "exec_err": 0,
+    "relaxed_score": 4.42,
+    "relaxed_sr": 0.0,
+    "strict_score": 0.5,
+    "strict_sr": 0.0
+  },
+  "by_paradigm": {
+    "asym_hold_move": {
+      "n": 8,
+      "scored": 8,
+      "exec_err": 0,
+      "relaxed_score": 0.15,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "asym_sequential": {
+      "n": 10,
+      "scored": 10,
+      "exec_err": 0,
+      "relaxed_score": 4.07,
+      "relaxed_sr": 0.0,
+      "strict_score": 2.5,
+      "strict_sr": 0.0
+    },
+    "handoff": {
+      "n": 8,
+      "scored": 8,
+      "exec_err": 0,
+      "relaxed_score": 2.14,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "rendezvous": {
+      "n": 16,
+      "scored": 16,
+      "exec_err": 0,
+      "relaxed_score": 5.04,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "sync_dual": {
+      "n": 8,
+      "scored": 8,
+      "exec_err": 0,
+      "relaxed_score": 10.2,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    }
+  },
+  "per_case": {
+    "dual--block_handoff--0": {
+      "paradigm": "handoff",
+      "task": "build_tower",
+      "status": "scored",
+      "relaxed_score": 0.0,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--block_handoff--1": {
+      "paradigm": "handoff",
+      "task": "build_tower",
+      "status": "scored",
+      "relaxed_score": 2.026,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--block_handoff--2": {
+      "paradigm": "handoff",
+      "task": "build_tower",
+      "status": "scored",
+      "relaxed_score": 0.063,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--block_handoff--3": {
+      "paradigm": "handoff",
+      "task": "build_tower",
+      "status": "scored",
+      "relaxed_score": 9.869,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--block_handoff--4": {
+      "paradigm": "handoff",
+      "task": "build_tower",
+      "status": "scored",
+      "relaxed_score": 0.0,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--block_handoff--5": {
+      "paradigm": "handoff",
+      "task": "build_tower",
+      "status": "scored",
+      "relaxed_score": 3.619,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--block_handoff--6": {
+      "paradigm": "handoff",
+      "task": "build_tower",
+      "status": "scored",
+      "relaxed_score": 0.0,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--block_handoff--7": {
+      "paradigm": "handoff",
+      "task": "build_tower",
+      "status": "scored",
+      "relaxed_score": 1.529,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--left_receiver--0": {
+      "paradigm": "rendezvous",
+      "task": "align_blocks",
+      "status": "scored",
+      "relaxed_score": 1.796,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--left_receiver--1": {
+      "paradigm": "rendezvous",
+      "task": "align_blocks",
+      "status": "scored",
+      "relaxed_score": 2.536,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--left_receiver--2": {
+      "paradigm": "rendezvous",
+      "task": "align_blocks",
+      "status": "scored",
+      "relaxed_score": 8.928,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--left_receiver--3": {
+      "paradigm": "rendezvous",
+      "task": "align_blocks",
+      "status": "scored",
+      "relaxed_score": 4.477,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--left_receiver--4": {
+      "paradigm": "rendezvous",
+      "task": "align_blocks",
+      "status": "scored",
+      "relaxed_score": 6.35,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--left_receiver--5": {
+      "paradigm": "rendezvous",
+      "task": "align_blocks",
+      "status": "scored",
+      "relaxed_score": 2.479,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--left_receiver--6": {
+      "paradigm": "rendezvous",
+      "task": "align_blocks",
+      "status": "scored",
+      "relaxed_score": 8.011,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--left_receiver--7": {
+      "paradigm": "rendezvous",
+      "task": "align_blocks",
+      "status": "scored",
+      "relaxed_score": 4.405,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--right_receiver--0": {
+      "paradigm": "rendezvous",
+      "task": "align_blocks",
+      "status": "scored",
+      "relaxed_score": 2.268,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--right_receiver--1": {
+      "paradigm": "rendezvous",
+      "task": "align_blocks",
+      "status": "scored",
+      "relaxed_score": 4.004,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--right_receiver--2": {
+      "paradigm": "rendezvous",
+      "task": "align_blocks",
+      "status": "scored",
+      "relaxed_score": 7.511,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--right_receiver--3": {
+      "paradigm": "rendezvous",
+      "task": "align_blocks",
+      "status": "scored",
+      "relaxed_score": 6.05,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--right_receiver--4": {
+      "paradigm": "rendezvous",
+      "task": "align_blocks",
+      "status": "scored",
+      "relaxed_score": 2.333,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--right_receiver--5": {
+      "paradigm": "rendezvous",
+      "task": "align_blocks",
+      "status": "scored",
+      "relaxed_score": 3.965,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--right_receiver--6": {
+      "paradigm": "rendezvous",
+      "task": "align_blocks",
+      "status": "scored",
+      "relaxed_score": 8.083,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual--right_receiver--7": {
+      "paradigm": "rendezvous",
+      "task": "align_blocks",
+      "status": "scored",
+      "relaxed_score": 7.404,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-cover_blocks-1": {
+      "paradigm": "sync_dual",
+      "task": "cover_blocks",
+      "status": "scored",
+      "relaxed_score": 20.0,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-cover_blocks-3": {
+      "paradigm": "sync_dual",
+      "task": "cover_blocks",
+      "status": "scored",
+      "relaxed_score": 20.015,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-cover_blocks-5": {
+      "paradigm": "sync_dual",
+      "task": "cover_blocks",
+      "status": "scored",
+      "relaxed_score": 20.756,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-cover_blocks-7": {
+      "paradigm": "sync_dual",
+      "task": "cover_blocks",
+      "status": "scored",
+      "relaxed_score": 20.0,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-fill_pen_holder-0": {
+      "paradigm": "asym_sequential",
+      "task": "fill_pen_holder",
+      "status": "scored",
+      "relaxed_score": 0.005,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-fill_pen_holder-2": {
+      "paradigm": "asym_sequential",
+      "task": "fill_pen_holder",
+      "status": "scored",
+      "relaxed_score": 0.002,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-fill_pen_holder-4": {
+      "paradigm": "asym_sequential",
+      "task": "fill_pen_holder",
+      "status": "scored",
+      "relaxed_score": 0.001,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-fill_pen_holder-6": {
+      "paradigm": "asym_sequential",
+      "task": "fill_pen_holder",
+      "status": "scored",
+      "relaxed_score": 0.002,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-hang_mugs-0": {
+      "paradigm": "asym_hold_move",
+      "task": "hang_mugs",
+      "status": "scored",
+      "relaxed_score": 0.0,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-hang_mugs-1": {
+      "paradigm": "asym_hold_move",
+      "task": "hang_mugs",
+      "status": "scored",
+      "relaxed_score": 0.0,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-hang_mugs-2": {
+      "paradigm": "asym_hold_move",
+      "task": "hang_mugs",
+      "status": "scored",
+      "relaxed_score": 0.0,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-hang_mugs-6": {
+      "paradigm": "asym_hold_move",
+      "task": "hang_mugs",
+      "status": "scored",
+      "relaxed_score": 0.0,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-insert_tubes-1": {
+      "paradigm": "asym_sequential",
+      "task": "insert_tubes",
+      "status": "scored",
+      "relaxed_score": 2.369,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-insert_tubes-4": {
+      "paradigm": "asym_sequential",
+      "task": "insert_tubes",
+      "status": "scored",
+      "relaxed_score": 0.008,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-insert_tubes-7": {
+      "paradigm": "asym_sequential",
+      "task": "insert_tubes",
+      "status": "scored",
+      "relaxed_score": 2.757,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-pour_by_language-0": {
+      "paradigm": "asym_sequential",
+      "task": "pour_by_language",
+      "status": "scored",
+      "relaxed_score": 13.133,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-pour_by_language-3": {
+      "paradigm": "asym_sequential",
+      "task": "pour_by_language",
+      "status": "scored",
+      "relaxed_score": 11.888,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-pour_by_language-6": {
+      "paradigm": "asym_sequential",
+      "task": "pour_by_language",
+      "status": "scored",
+      "relaxed_score": 10.538,
+      "relaxed_sr": 0.0,
+      "strict_score": 25.0,
+      "strict_sr": 0.0
+    },
+    "dual-store_tools_in_toolbox-1": {
+      "paradigm": "asym_hold_move",
+      "task": "store_tools_in_toolbox",
+      "status": "scored",
+      "relaxed_score": 0.017,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-store_tools_in_toolbox-3": {
+      "paradigm": "asym_hold_move",
+      "task": "store_tools_in_toolbox",
+      "status": "scored",
+      "relaxed_score": 1.148,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-store_tools_in_toolbox-5": {
+      "paradigm": "asym_hold_move",
+      "task": "store_tools_in_toolbox",
+      "status": "scored",
+      "relaxed_score": 0.0,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-store_tools_in_toolbox-7": {
+      "paradigm": "asym_hold_move",
+      "task": "store_tools_in_toolbox",
+      "status": "scored",
+      "relaxed_score": 0.007,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-sweep_blocks-0": {
+      "paradigm": "sync_dual",
+      "task": "sweep_blocks",
+      "status": "scored",
+      "relaxed_score": 0.065,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-sweep_blocks-2": {
+      "paradigm": "sync_dual",
+      "task": "sweep_blocks",
+      "status": "scored",
+      "relaxed_score": 0.271,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-sweep_blocks-4": {
+      "paradigm": "sync_dual",
+      "task": "sweep_blocks",
+      "status": "scored",
+      "relaxed_score": 0.459,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    },
+    "dual-sweep_blocks-6": {
+      "paradigm": "sync_dual",
+      "task": "sweep_blocks",
+      "status": "scored",
+      "relaxed_score": 0.008,
+      "relaxed_sr": 0.0,
+      "strict_score": 0.0,
+      "strict_sr": 0.0
+    }
+  }
+}

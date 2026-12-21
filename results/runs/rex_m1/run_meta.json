@@ -1,0 +1,8 @@
+{
+  "model_name": "rex_m1",
+  "display_name": "Rex-M1-preview",
+  "checkpoint": "rex-m1-preview",
+  "benchmark": "roboatomic-1.0",
+  "prompt_mode": "full",
+  "replan_steps": 16
+}

@@ -1,0 +1,8 @@
+{
+  "model_name": "auriga_atom",
+  "display_name": "Auriga-Atom (Ours)",
+  "checkpoint": "118_100000",
+  "benchmark": "roboatomic-1.0",
+  "prompt_mode": "full",
+  "replan_steps": 16
+}

@@ -1,0 +1,8 @@
+{
+  "model_name": "bagel1",
+  "display_name": "Bagel-1",
+  "checkpoint": "bagel-robotics-1",
+  "benchmark": "roboatomic-1.0",
+  "prompt_mode": "full",
+  "replan_steps": 16
+}

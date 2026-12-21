@@ -1,0 +1,8 @@
+{
+  "model_name": "simate_beta",
+  "display_name": "Simate-beta",
+  "checkpoint": "simate-beta",
+  "benchmark": "roboatomic-1.0",
+  "prompt_mode": "full",
+  "replan_steps": 16
+}

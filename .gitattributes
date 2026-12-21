@@ -1,0 +1,3 @@
+# Frozen modules, schedules and hashes retain their bytes on Windows checkouts.
+* -text
+*.md text eol=lf

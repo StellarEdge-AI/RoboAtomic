@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dojo-bench"
+version = "1.0.0"
+description = "RoboAtomic: An Atomic-Level, Physics-Verified Benchmark for Generalist Bimanual Manipulation Policies (718 settings, 250 Hz PhysX, zero-LLM grading)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+runtime = ["numpy", "msgpack", "websockets>=12", "scipy"]
+dev = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://roboatomic-benchmark.pages.dev/"
+Repository = "https://github.com/StellarEdge-AI/RoboAtomic"
+
+[project.scripts]
+dojo-bench = "dojo_bench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["dojo_bench*", "spatial*", "extended*", "scoring*"]
+
+[tool.setuptools.package-data]
+dojo_bench = ["manifests/*.json", "assets/*.tar.gz", "examples/*"]

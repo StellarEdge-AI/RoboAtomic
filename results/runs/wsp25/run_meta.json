@@ -1,0 +1,8 @@
+{
+  "model_name": "wsp25",
+  "display_name": "WorldScape-2.5",
+  "checkpoint": "worldscape-policy-2-5",
+  "benchmark": "roboatomic-1.0",
+  "prompt_mode": "full",
+  "replan_steps": 16
+}

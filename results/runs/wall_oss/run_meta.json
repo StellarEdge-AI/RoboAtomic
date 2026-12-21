@@ -1,0 +1,8 @@
+{
+  "model_name": "wall_oss",
+  "display_name": "Wall-OSS",
+  "checkpoint": "wall-oss-1.0-lite-robodojo",
+  "benchmark": "roboatomic-1.0",
+  "prompt_mode": "full",
+  "replan_steps": 16
+}

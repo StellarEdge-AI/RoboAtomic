@@ -1,0 +1,2051 @@
+{
+  "version": "roboatomic-1.0",
+  "manifest_version": "roboatomic-1.0",
+  "scoring_mode": "common",
+  "snapshot_utc": "2026-12-21T11:08:35+00:00",
+  "checkpoints": {
+    "auriga_atom": "118_100000",
+    "awomo05": "awomo-0.5-robodojo",
+    "bagel1": "bagel-robotics-1",
+    "era0_5b": "era0-5b-robodojo",
+    "gigabrain08": "gigabrain-0.8-wam",
+    "hwm0": "hwm-0-preview-robodojo",
+    "rex_m1": "rex-m1-preview",
+    "sana_robot_ar": "sana-robot-ar-robodojo",
+    "simate_beta": "simate-beta",
+    "vpp2": "vpp2-joint2b-s100000",
+    "wall_oss": "wall-oss-1.0-lite-robodojo",
+    "wsp25": "worldscape-policy-2-5"
+  },
+  "dropped": {
+    "spatial_3.1/prep": 1,
+    "spatial_3.2/prep": 1
+  },
+  "dimensions": {
+    "D1": {
+      "label": "Instruction Following",
+      "weight": 15,
+      "scores": {
+        "auriga_atom": 28.57,
+        "awomo05": 23.81,
+        "bagel1": 21.43,
+        "era0_5b": 23.81,
+        "gigabrain08": 22.62,
+        "hwm0": 20.24,
+        "rex_m1": 25.0,
+        "sana_robot_ar": 23.81,
+        "simate_beta": 19.05,
+        "vpp2": 22.62,
+        "wall_oss": 28.57,
+        "wsp25": 26.19
+      },
+      "components": [
+        {
+          "label": "Reach vs Grasp Exclusivity",
+          "n": 28,
+          "scores": {
+            "auriga_atom": 7.14,
+            "awomo05": 7.14,
+            "bagel1": 3.57,
+            "era0_5b": 0.0,
+            "gigabrain08": 3.57,
+            "hwm0": 0.0,
+            "rex_m1": 0.0,
+            "sana_robot_ar": 3.57,
+            "simate_beta": 0.0,
+            "vpp2": 3.57,
+            "wall_oss": 0.0,
+            "wsp25": 0.0
+          }
+        },
+        {
+          "label": "Close vs Grasp Exclusivity",
+          "n": 28,
+          "scores": {
+            "auriga_atom": 0.0,
+            "awomo05": 0.0,
+            "bagel1": 0.0,
+            "era0_5b": 0.0,
+            "gigabrain08": 0.0,
+            "hwm0": 0.0,
+            "rex_m1": 0.0,
+            "sana_robot_ar": 0.0,
+            "simate_beta": 0.0,
+            "vpp2": 0.0,
+            "wall_oss": 0.0,
+            "wsp25": 3.57
+          }
+        },
+        {
+          "label": "First-Contact Target Grounding",
+          "n": 28,
+          "scores": {
+            "auriga_atom": 78.57,
+            "awomo05": 64.29,
+            "bagel1": 60.71,
+            "era0_5b": 71.43,
+            "gigabrain08": 64.29,
+            "hwm0": 60.71,
+            "rex_m1": 75.0,
+            "sana_robot_ar": 67.86,
+            "simate_beta": 57.14,
+            "vpp2": 64.29,
+            "wall_oss": 85.71,
+            "wsp25": 75.0
+          }
+        }
+      ]
+    },
+    "D2": {
+      "label": "Spatial Precision",
+      "weight": 20,
+      "scores": {
+        "auriga_atom": 31.23,
+        "awomo05": 20.86,
+        "bagel1": 11.55,
+        "era0_5b": 20.63,
+        "gigabrain08": 16.44,
+        "hwm0": 18.54,
+        "rex_m1": 19.4,
+        "sana_robot_ar": 21.28,
+        "simate_beta": 21.24,
+        "vpp2": 9.49,
+        "wall_oss": 28.12,
+        "wsp25": 24.22
+      },
+      "components": [
+        {
+          "label": "Place — Release Pose Accuracy",
+          "n": 119,
+          "scores": {
+            "auriga_atom": 38.84,
+            "awomo05": 18.41,
+            "bagel1": 19.37,
+            "era0_5b": 33.68,
+            "gigabrain08": 25.43,
+            "hwm0": 19.12,
+            "rex_m1": 33.86,
+            "sana_robot_ar": 35.87,
+            "simate_beta": 19.13,
+            "vpp2": 16.2,
+            "wall_oss": 42.07,
+            "wsp25": 39.89
+          }
+        },
+        {
+          "label": "Stop — Open-Gripper Positioning",
+          "n": 23,
+          "scores": {
+            "auriga_atom": 21.1,
+            "awomo05": 42.16,
+            "bagel1": 13.94,
+            "era0_5b": 12.09,
+            "gigabrain08": 6.36,
+            "hwm0": 22.31,
+            "rex_m1": 1.59,
+            "sana_robot_ar": 5.22,
+            "simate_beta": 17.21,
+            "vpp2": 14.23,
+            "wall_oss": 20.52,
+            "wsp25": 28.89
+          }
+        },
+        {
+          "label": "Orient — Held-Object Alignment",
+          "n": 48,
+          "scores": {
+            "auriga_atom": 29.78,
+            "awomo05": 8.83,
+            "bagel1": 7.9,
+            "era0_5b": 21.67,
+            "gigabrain08": 17.36,
+            "hwm0": 22.51,
+            "rex_m1": 23.12,
+            "sana_robot_ar": 17.63,
+            "simate_beta": 20.22,
+            "vpp2": 5.56,
+            "wall_oss": 25.88,
+            "wsp25": 13.82
+          }
+        },
+        {
+          "label": "Insert — Tight Insertion & Assembly",
+          "n": 48,
+          "scores": {
+            "auriga_atom": 35.22,
+            "awomo05": 14.03,
+            "bagel1": 4.98,
+            "era0_5b": 15.09,
+            "gigabrain08": 16.61,
+            "hwm0": 10.22,
+            "rex_m1": 19.05,
+            "sana_robot_ar": 26.39,
+            "simate_beta": 28.4,
+            "vpp2": 1.97,
+            "wall_oss": 24.01,
+            "wsp25": 14.28
+          }
+        }
+      ],
+      "strict_sr_ref": {
+        "auriga_atom": 3.78,
+        "awomo05": 0.0,
+        "bagel1": 0.84,
+        "era0_5b": 1.68,
+        "gigabrain08": 1.26,
+        "hwm0": 0.0,
+        "rex_m1": 1.68,
+        "sana_robot_ar": 5.04,
+        "simate_beta": 0.0,
+        "vpp2": 0.84,
+        "wall_oss": 3.36,
+        "wsp25": 1.68
+      }
+    },
+    "D3": {
+      "label": "Grasp & Object Stability",
+      "weight": 20,
+      "scores": {
+        "auriga_atom": 65.21,
+        "awomo05": 47.27,
+        "bagel1": 45.47,
+        "era0_5b": 37.73,
+        "gigabrain08": 33.5,
+        "hwm0": 39.13,
+        "rex_m1": 47.23,
+        "sana_robot_ar": 45.46,
+        "simate_beta": 50.84,
+        "vpp2": 51.19,
+        "wall_oss": 55.82,
+        "wsp25": 43.44
+      },
+      "components": [
+        {
+          "label": "Empty-Hand Grasp & Lift",
+          "n": 17,
+          "scores": {
+            "auriga_atom": 88.24,
+            "awomo05": 52.94,
+            "bagel1": 47.06,
+            "era0_5b": 52.94,
+            "gigabrain08": 41.18,
+            "hwm0": 41.18,
+            "rex_m1": 70.59,
+            "sana_robot_ar": 41.18,
+            "simate_beta": 76.47,
+            "vpp2": 64.71,
+            "wall_oss": 76.47,
+            "wsp25": 64.71
+          }
+        },
+        {
+          "label": "Terminal Grasp Hold",
+          "n": 28,
+          "scores": {
+            "auriga_atom": 46.43,
+            "awomo05": 32.14,
+            "bagel1": 32.14,
+            "era0_5b": 28.57,
+            "gigabrain08": 21.43,
+            "hwm0": 28.57,
+            "rex_m1": 21.43,
+            "sana_robot_ar": 32.14,
+            "simate_beta": 28.57,
+            "vpp2": 39.29,
+            "wall_oss": 39.29,
+            "wsp25": 35.71
+          }
+        },
+        {
+          "label": "Continuous Bilateral Contact",
+          "n": 52,
+          "scores": {
+            "auriga_atom": 82.69,
+            "awomo05": 69.23,
+            "bagel1": 46.15,
+            "era0_5b": 34.62,
+            "gigabrain08": 19.23,
+            "hwm0": 34.62,
+            "rex_m1": 40.38,
+            "sana_robot_ar": 34.62,
+            "simate_beta": 46.15,
+            "vpp2": 44.23,
+            "wall_oss": 42.31,
+            "wsp25": 21.15
+          }
+        },
+        {
+          "label": "Stable Handover Placement",
+          "n": 23,
+          "scores": {
+            "auriga_atom": 43.48,
+            "awomo05": 34.78,
+            "bagel1": 56.52,
+            "era0_5b": 34.78,
+            "gigabrain08": 52.17,
+            "hwm0": 52.17,
+            "rex_m1": 56.52,
+            "sana_robot_ar": 73.91,
+            "simate_beta": 52.17,
+            "vpp2": 56.52,
+            "wall_oss": 65.22,
+            "wsp25": 52.17
+          }
+        }
+      ]
+    },
+    "D4": {
+      "label": "Long-Horizon Chaining",
+      "weight": 15,
+      "scores": {
+        "auriga_atom": 43.19,
+        "awomo05": 22.86,
+        "bagel1": 22.33,
+        "era0_5b": 25.58,
+        "gigabrain08": 17.36,
+        "hwm0": 20.08,
+        "rex_m1": 34.78,
+        "sana_robot_ar": 15.72,
+        "simate_beta": 31.78,
+        "vpp2": 26.94,
+        "wall_oss": 41.53,
+        "wsp25": 27.72
+      },
+      "details": {
+        "auriga_atom": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "score": {
+            "mean": 43.19,
+            "std": 3.91,
+            "values": [
+              46.08,
+              44.75,
+              38.75
+            ]
+          },
+          "full_sr": {
+            "mean": 30.0,
+            "std": 5.29,
+            "values": [
+              34.0,
+              32.0,
+              24.0
+            ]
+          },
+          "stage_progress": {
+            "mean": 56.39,
+            "std": 2.53,
+            "values": [
+              58.17,
+              57.5,
+              53.5
+            ]
+          }
+        },
+        "awomo05": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "score": {
+            "mean": 22.86,
+            "std": 1.25,
+            "values": [
+              21.83,
+              24.25,
+              22.5
+            ]
+          },
+          "full_sr": {
+            "mean": 14.0,
+            "std": 2.0,
+            "values": [
+              14.0,
+              16.0,
+              12.0
+            ]
+          },
+          "stage_progress": {
+            "mean": 31.72,
+            "std": 1.8,
+            "values": [
+              29.67,
+              32.5,
+              33.0
+            ]
+          }
+        },
+        "bagel1": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "score": {
+            "mean": 22.33,
+            "std": 0.88,
+            "values": [
+              22.25,
+              21.5,
+              23.25
+            ]
+          },
+          "full_sr": {
+            "mean": 13.33,
+            "std": 1.15,
+            "values": [
+              14.0,
+              12.0,
+              14.0
+            ]
+          },
+          "stage_progress": {
+            "mean": 31.33,
+            "std": 1.04,
+            "values": [
+              30.5,
+              31.0,
+              32.5
+            ]
+          }
+        },
+        "era0_5b": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "score": {
+            "mean": 25.58,
+            "std": 2.42,
+            "values": [
+              23.75,
+              28.33,
+              24.67
+            ]
+          },
+          "full_sr": {
+            "mean": 17.33,
+            "std": 2.31,
+            "values": [
+              16.0,
+              20.0,
+              16.0
+            ]
+          },
+          "stage_progress": {
+            "mean": 33.83,
+            "std": 2.62,
+            "values": [
+              31.5,
+              36.67,
+              33.33
+            ]
+          }
+        },
+        "gigabrain08": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "score": {
+            "mean": 17.36,
+            "std": 1.46,
+            "values": [
+              17.33,
+              18.83,
+              15.92
+            ]
+          },
+          "full_sr": {
+            "mean": 8.0,
+            "std": 2.0,
+            "values": [
+              8.0,
+              10.0,
+              6.0
+            ]
+          },
+          "stage_progress": {
+            "mean": 26.72,
+            "std": 0.92,
+            "values": [
+              26.67,
+              27.67,
+              25.83
+            ]
+          }
+        },
+        "hwm0": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "score": {
+            "mean": 20.08,
+            "std": 1.3,
+            "values": [
+              21.58,
+              19.33,
+              19.33
+            ]
+          },
+          "full_sr": {
+            "mean": 12.67,
+            "std": 1.15,
+            "values": [
+              14.0,
+              12.0,
+              12.0
+            ]
+          },
+          "stage_progress": {
+            "mean": 27.5,
+            "std": 1.44,
+            "values": [
+              29.17,
+              26.67,
+              26.67
+            ]
+          }
+        },
+        "rex_m1": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "score": {
+            "mean": 34.78,
+            "std": 0.84,
+            "values": [
+              35.67,
+              34.67,
+              34.0
+            ]
+          },
+          "full_sr": {
+            "mean": 25.33,
+            "std": 1.15,
+            "values": [
+              26.0,
+              26.0,
+              24.0
+            ]
+          },
+          "stage_progress": {
+            "mean": 44.22,
+            "std": 1.02,
+            "values": [
+              45.33,
+              43.33,
+              44.0
+            ]
+          }
+        },
+        "sana_robot_ar": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "score": {
+            "mean": 15.72,
+            "std": 0.42,
+            "values": [
+              15.33,
+              15.67,
+              16.17
+            ]
+          },
+          "full_sr": {
+            "mean": 3.33,
+            "std": 1.15,
+            "values": [
+              2.0,
+              4.0,
+              4.0
+            ]
+          },
+          "stage_progress": {
+            "mean": 28.11,
+            "std": 0.7,
+            "values": [
+              28.67,
+              27.33,
+              28.33
+            ]
+          }
+        },
+        "simate_beta": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "score": {
+            "mean": 31.78,
+            "std": 1.88,
+            "values": [
+              31.0,
+              30.42,
+              33.92
+            ]
+          },
+          "full_sr": {
+            "mean": 23.33,
+            "std": 2.31,
+            "values": [
+              22.0,
+              22.0,
+              26.0
+            ]
+          },
+          "stage_progress": {
+            "mean": 40.22,
+            "std": 1.51,
+            "values": [
+              40.0,
+              38.83,
+              41.83
+            ]
+          }
+        },
+        "vpp2": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "score": {
+            "mean": 26.94,
+            "std": 0.2,
+            "values": [
+              26.83,
+              26.83,
+              27.17
+            ]
+          },
+          "full_sr": {
+            "mean": 18.0,
+            "std": 0.0,
+            "values": [
+              18.0,
+              18.0,
+              18.0
+            ]
+          },
+          "stage_progress": {
+            "mean": 35.89,
+            "std": 0.38,
+            "values": [
+              35.67,
+              35.67,
+              36.33
+            ]
+          }
+        },
+        "wall_oss": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "score": {
+            "mean": 41.53,
+            "std": 3.06,
+            "values": [
+              38.17,
+              42.25,
+              44.17
+            ]
+          },
+          "full_sr": {
+            "mean": 32.67,
+            "std": 4.16,
+            "values": [
+              28.0,
+              34.0,
+              36.0
+            ]
+          },
+          "stage_progress": {
+            "mean": 50.39,
+            "std": 2.0,
+            "values": [
+              48.33,
+              50.5,
+              52.33
+            ]
+          }
+        },
+        "wsp25": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "score": {
+            "mean": 27.72,
+            "std": 1.34,
+            "values": [
+              26.75,
+              27.17,
+              29.25
+            ]
+          },
+          "full_sr": {
+            "mean": 18.0,
+            "std": 2.0,
+            "values": [
+              16.0,
+              18.0,
+              20.0
+            ]
+          },
+          "stage_progress": {
+            "mean": 37.44,
+            "std": 1.09,
+            "values": [
+              37.5,
+              36.33,
+              38.5
+            ]
+          }
+        }
+      }
+    },
+    "D5": {
+      "label": "Visual Robustness",
+      "weight": 10,
+      "scores": {
+        "auriga_atom": 74.54,
+        "awomo05": 19.56,
+        "bagel1": 29.86,
+        "era0_5b": 30.09,
+        "gigabrain08": 22.34,
+        "hwm0": 28.59,
+        "rex_m1": 68.86,
+        "sana_robot_ar": 3.94,
+        "simate_beta": 44.56,
+        "vpp2": 37.15,
+        "wall_oss": 64.93,
+        "wsp25": 41.78
+      },
+      "details": {
+        "auriga_atom": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "macro_joint_sr": {
+            "mean": 74.54,
+            "std": 4.66,
+            "values": [
+              71.18,
+              79.86,
+              72.57
+            ]
+          },
+          "macro_retention": {
+            "mean": 95.83,
+            "std": 0.93,
+            "values": [
+              94.91,
+              95.83,
+              96.76
+            ]
+          },
+          "clean_control_sr": {
+            "mean": 77.78,
+            "std": 4.81,
+            "values": [
+              75.0,
+              83.33,
+              75.0
+            ]
+          },
+          "by_stage_retention": {
+            "photometric": {
+              "mean": 90.37,
+              "std": 4.5,
+              "values": [
+                85.19,
+                93.33,
+                92.59
+              ]
+            },
+            "table_texture": {
+              "mean": 96.48,
+              "std": 3.06,
+              "values": [
+                94.44,
+                95.0,
+                100.0
+              ]
+            },
+            "distractors": {
+              "mean": 100.0,
+              "std": 0.0,
+              "values": [
+                100.0,
+                100.0,
+                100.0
+              ]
+            },
+            "camera_jitter": {
+              "mean": 96.48,
+              "std": 3.06,
+              "values": [
+                100.0,
+                95.0,
+                94.44
+              ]
+            }
+          }
+        },
+        "awomo05": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "macro_joint_sr": {
+            "mean": 19.56,
+            "std": 2.09,
+            "values": [
+              17.36,
+              21.53,
+              19.79
+            ]
+          },
+          "macro_retention": {
+            "mean": 64.47,
+            "std": 5.03,
+            "values": [
+              69.44,
+              64.58,
+              59.38
+            ]
+          },
+          "clean_control_sr": {
+            "mean": 30.55,
+            "std": 4.81,
+            "values": [
+              25.0,
+              33.33,
+              33.33
+            ]
+          },
+          "by_stage_retention": {
+            "photometric": {
+              "mean": 78.7,
+              "std": 4.24,
+              "values": [
+                77.78,
+                83.33,
+                75.0
+              ]
+            },
+            "table_texture": {
+              "mean": 65.28,
+              "std": 16.84,
+              "values": [
+                83.33,
+                62.5,
+                50.0
+              ]
+            },
+            "distractors": {
+              "mean": 72.22,
+              "std": 4.81,
+              "values": [
+                66.67,
+                75.0,
+                75.0
+              ]
+            },
+            "camera_jitter": {
+              "mean": 41.67,
+              "std": 7.22,
+              "values": [
+                50.0,
+                37.5,
+                37.5
+              ]
+            }
+          }
+        },
+        "bagel1": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "macro_joint_sr": {
+            "mean": 29.86,
+            "std": 1.2,
+            "values": [
+              31.25,
+              29.17,
+              29.16
+            ]
+          },
+          "macro_retention": {
+            "mean": 56.75,
+            "std": 2.75,
+            "values": [
+              53.57,
+              58.33,
+              58.34
+            ]
+          },
+          "clean_control_sr": {
+            "mean": 52.78,
+            "std": 4.81,
+            "values": [
+              58.33,
+              50.0,
+              50.0
+            ]
+          },
+          "by_stage_retention": {
+            "photometric": {
+              "mean": 73.81,
+              "std": 8.58,
+              "values": [
+                71.43,
+                83.33,
+                66.67
+              ]
+            },
+            "table_texture": {
+              "mean": 63.49,
+              "std": 5.5,
+              "values": [
+                57.14,
+                66.67,
+                66.67
+              ]
+            },
+            "distractors": {
+              "mean": 89.68,
+              "std": 9.02,
+              "values": [
+                85.71,
+                83.33,
+                100.0
+              ]
+            },
+            "camera_jitter": {
+              "mean": 0.0,
+              "std": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "era0_5b": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "macro_joint_sr": {
+            "mean": 30.09,
+            "std": 2.51,
+            "values": [
+              28.47,
+              28.82,
+              32.98
+            ]
+          },
+          "macro_retention": {
+            "mean": 77.92,
+            "std": 8.2,
+            "values": [
+              85.42,
+              69.17,
+              79.17
+            ]
+          },
+          "clean_control_sr": {
+            "mean": 38.89,
+            "std": 4.82,
+            "values": [
+              33.33,
+              41.67,
+              41.67
+            ]
+          },
+          "by_stage_retention": {
+            "photometric": {
+              "mean": 88.34,
+              "std": 2.89,
+              "values": [
+                91.67,
+                86.67,
+                86.67
+              ]
+            },
+            "table_texture": {
+              "mean": 65.0,
+              "std": 13.23,
+              "values": [
+                75.0,
+                50.0,
+                70.0
+              ]
+            },
+            "distractors": {
+              "mean": 86.67,
+              "std": 11.55,
+              "values": [
+                100.0,
+                80.0,
+                80.0
+              ]
+            },
+            "camera_jitter": {
+              "mean": 71.67,
+              "std": 10.41,
+              "values": [
+                75.0,
+                60.0,
+                80.0
+              ]
+            }
+          }
+        },
+        "gigabrain08": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "macro_joint_sr": {
+            "mean": 22.34,
+            "std": 1.45,
+            "values": [
+              21.18,
+              21.88,
+              23.96
+            ]
+          },
+          "macro_retention": {
+            "mean": 67.01,
+            "std": 4.34,
+            "values": [
+              63.54,
+              65.62,
+              71.88
+            ]
+          },
+          "clean_control_sr": {
+            "mean": 33.33,
+            "std": 0.0,
+            "values": [
+              33.33,
+              33.33,
+              33.33
+            ]
+          },
+          "by_stage_retention": {
+            "photometric": {
+              "mean": 88.89,
+              "std": 12.73,
+              "values": [
+                91.67,
+                75.0,
+                100.0
+              ]
+            },
+            "table_texture": {
+              "mean": 62.5,
+              "std": 0.0,
+              "values": [
+                62.5,
+                62.5,
+                62.5
+              ]
+            },
+            "distractors": {
+              "mean": 66.67,
+              "std": 14.43,
+              "values": [
+                50.0,
+                75.0,
+                75.0
+              ]
+            },
+            "camera_jitter": {
+              "mean": 50.0,
+              "std": 0.0,
+              "values": [
+                50.0,
+                50.0,
+                50.0
+              ]
+            }
+          }
+        },
+        "hwm0": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "macro_joint_sr": {
+            "mean": 28.59,
+            "std": 1.0,
+            "values": [
+              27.43,
+              29.17,
+              29.17
+            ]
+          },
+          "macro_retention": {
+            "mean": 64.72,
+            "std": 5.91,
+            "values": [
+              65.83,
+              58.33,
+              70.0
+            ]
+          },
+          "clean_control_sr": {
+            "mean": 44.45,
+            "std": 4.81,
+            "values": [
+              41.67,
+              50.0,
+              41.67
+            ]
+          },
+          "by_stage_retention": {
+            "photometric": {
+              "mean": 92.22,
+              "std": 8.39,
+              "values": [
+                93.33,
+                83.33,
+                100.0
+              ]
+            },
+            "table_texture": {
+              "mean": 56.67,
+              "std": 5.77,
+              "values": [
+                60.0,
+                50.0,
+                60.0
+              ]
+            },
+            "distractors": {
+              "mean": 94.44,
+              "std": 9.62,
+              "values": [
+                100.0,
+                83.33,
+                100.0
+              ]
+            },
+            "camera_jitter": {
+              "mean": 15.56,
+              "std": 5.09,
+              "values": [
+                10.0,
+                16.67,
+                20.0
+              ]
+            }
+          }
+        },
+        "rex_m1": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "macro_joint_sr": {
+            "mean": 68.86,
+            "std": 4.99,
+            "values": [
+              72.57,
+              70.83,
+              63.19
+            ]
+          },
+          "macro_retention": {
+            "mean": 80.24,
+            "std": 3.61,
+            "values": [
+              79.17,
+              77.28,
+              84.26
+            ]
+          },
+          "clean_control_sr": {
+            "mean": 86.11,
+            "std": 9.62,
+            "values": [
+              91.67,
+              91.67,
+              75.0
+            ]
+          },
+          "by_stage_retention": {
+            "photometric": {
+              "mean": 92.48,
+              "std": 1.52,
+              "values": [
+                93.94,
+                90.91,
+                92.59
+              ]
+            },
+            "table_texture": {
+              "mean": 72.9,
+              "std": 4.8,
+              "values": [
+                68.18,
+                72.73,
+                77.78
+              ]
+            },
+            "distractors": {
+              "mean": 90.24,
+              "std": 1.17,
+              "values": [
+                90.91,
+                90.91,
+                88.89
+              ]
+            },
+            "camera_jitter": {
+              "mean": 65.32,
+              "std": 11.71,
+              "values": [
+                63.64,
+                54.55,
+                77.78
+              ]
+            }
+          }
+        },
+        "sana_robot_ar": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "macro_joint_sr": {
+            "mean": 3.94,
+            "std": 3.43,
+            "values": [
+              5.56,
+              6.25,
+              0.0
+            ]
+          },
+          "macro_retention": {
+            "mean": 52.09,
+            "std": 20.63,
+            "values": [
+              66.67,
+              37.5
+            ]
+          },
+          "clean_control_sr": {
+            "mean": 8.33,
+            "std": 8.34,
+            "values": [
+              8.33,
+              16.67,
+              0.0
+            ]
+          },
+          "by_stage_retention": {
+            "photometric": {
+              "mean": 33.34,
+              "std": 47.14,
+              "values": [
+                66.67,
+                0.0
+              ]
+            },
+            "table_texture": {
+              "mean": 37.5,
+              "std": 17.68,
+              "values": [
+                50.0,
+                25.0
+              ]
+            },
+            "distractors": {
+              "mean": 100.0,
+              "std": 0.0,
+              "values": [
+                100.0,
+                100.0
+              ]
+            },
+            "camera_jitter": {
+              "mean": 37.5,
+              "std": 17.68,
+              "values": [
+                50.0,
+                25.0
+              ]
+            }
+          }
+        },
+        "simate_beta": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "macro_joint_sr": {
+            "mean": 44.56,
+            "std": 4.07,
+            "values": [
+              39.93,
+              46.18,
+              47.57
+            ]
+          },
+          "macro_retention": {
+            "mean": 76.89,
+            "std": 6.66,
+            "values": [
+              79.86,
+              69.27,
+              81.55
+            ]
+          },
+          "clean_control_sr": {
+            "mean": 58.33,
+            "std": 8.34,
+            "values": [
+              50.0,
+              66.67,
+              58.33
+            ]
+          },
+          "by_stage_retention": {
+            "photometric": {
+              "mean": 79.7,
+              "std": 9.96,
+              "values": [
+                77.78,
+                70.83,
+                90.48
+              ]
+            },
+            "table_texture": {
+              "mean": 67.86,
+              "std": 15.57,
+              "values": [
+                75.0,
+                50.0,
+                78.57
+              ]
+            },
+            "distractors": {
+              "mean": 85.51,
+              "std": 2.09,
+              "values": [
+                83.33,
+                87.5,
+                85.71
+              ]
+            },
+            "camera_jitter": {
+              "mean": 74.5,
+              "std": 7.76,
+              "values": [
+                83.33,
+                68.75,
+                71.43
+              ]
+            }
+          }
+        },
+        "vpp2": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "macro_joint_sr": {
+            "mean": 37.15,
+            "std": 1.25,
+            "values": [
+              36.11,
+              38.54,
+              36.8
+            ]
+          },
+          "macro_retention": {
+            "mean": 63.69,
+            "std": 2.14,
+            "values": [
+              61.91,
+              66.07,
+              63.09
+            ]
+          },
+          "clean_control_sr": {
+            "mean": 58.33,
+            "std": 0.0,
+            "values": [
+              58.33,
+              58.33,
+              58.33
+            ]
+          },
+          "by_stage_retention": {
+            "photometric": {
+              "mean": 80.95,
+              "std": 4.76,
+              "values": [
+                76.19,
+                85.71,
+                80.95
+              ]
+            },
+            "table_texture": {
+              "mean": 66.67,
+              "std": 4.12,
+              "values": [
+                64.29,
+                71.43,
+                64.29
+              ]
+            },
+            "distractors": {
+              "mean": 100.0,
+              "std": 0.0,
+              "values": [
+                100.0,
+                100.0,
+                100.0
+              ]
+            },
+            "camera_jitter": {
+              "mean": 7.14,
+              "std": 0.0,
+              "values": [
+                7.14,
+                7.14,
+                7.14
+              ]
+            }
+          }
+        },
+        "wall_oss": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "macro_joint_sr": {
+            "mean": 64.93,
+            "std": 1.39,
+            "values": [
+              63.54,
+              66.32,
+              64.93
+            ]
+          },
+          "macro_retention": {
+            "mean": 90.1,
+            "std": 4.6,
+            "values": [
+              95.31,
+              88.42,
+              86.58
+            ]
+          },
+          "clean_control_sr": {
+            "mean": 72.22,
+            "std": 4.81,
+            "values": [
+              66.67,
+              75.0,
+              75.0
+            ]
+          },
+          "by_stage_retention": {
+            "photometric": {
+              "mean": 96.3,
+              "std": 3.71,
+              "values": [
+                100.0,
+                92.59,
+                96.3
+              ]
+            },
+            "table_texture": {
+              "mean": 94.44,
+              "std": 5.56,
+              "values": [
+                100.0,
+                88.89,
+                94.44
+              ]
+            },
+            "distractors": {
+              "mean": 81.02,
+              "std": 5.61,
+              "values": [
+                87.5,
+                77.78,
+                77.78
+              ]
+            },
+            "camera_jitter": {
+              "mean": 88.66,
+              "std": 9.43,
+              "values": [
+                93.75,
+                94.44,
+                77.78
+              ]
+            }
+          }
+        },
+        "wsp25": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "macro_joint_sr": {
+            "mean": 41.78,
+            "std": 4.32,
+            "values": [
+              36.8,
+              44.1,
+              44.45
+            ]
+          },
+          "macro_retention": {
+            "mean": 75.13,
+            "std": 1.35,
+            "values": [
+              73.61,
+              75.59,
+              76.19
+            ]
+          },
+          "clean_control_sr": {
+            "mean": 55.55,
+            "std": 4.81,
+            "values": [
+              50.0,
+              58.33,
+              58.33
+            ]
+          },
+          "by_stage_retention": {
+            "photometric": {
+              "mean": 93.39,
+              "std": 2.55,
+              "values": [
+                94.44,
+                95.24,
+                90.48
+              ]
+            },
+            "table_texture": {
+              "mean": 90.08,
+              "std": 3.83,
+              "values": [
+                91.67,
+                85.71,
+                92.86
+              ]
+            },
+            "distractors": {
+              "mean": 100.0,
+              "std": 0.0,
+              "values": [
+                100.0,
+                100.0,
+                100.0
+              ]
+            },
+            "camera_jitter": {
+              "mean": 17.06,
+              "std": 7.56,
+              "values": [
+                8.33,
+                21.43,
+                21.43
+              ]
+            }
+          }
+        }
+      }
+    },
+    "D6": {
+      "label": "Bimanual Coordination",
+      "weight": 20,
+      "scores": {
+        "auriga_atom": 42.34,
+        "awomo05": 19.59,
+        "bagel1": 17.02,
+        "era0_5b": 19.94,
+        "gigabrain08": 18.95,
+        "hwm0": 12.57,
+        "rex_m1": 16.29,
+        "sana_robot_ar": 17.08,
+        "simate_beta": 15.6,
+        "vpp2": 17.39,
+        "wall_oss": 25.77,
+        "wsp25": 14.93
+      },
+      "d6a_isolation": {
+        "auriga_atom": 48.75,
+        "awomo05": 31.07,
+        "bagel1": 28.93,
+        "era0_5b": 29.82,
+        "gigabrain08": 18.75,
+        "hwm0": 20.27,
+        "rex_m1": 26.43,
+        "sana_robot_ar": 29.73,
+        "simate_beta": 25.98,
+        "vpp2": 29.82,
+        "wall_oss": 35.27,
+        "wsp25": 22.5
+      },
+      "d6b_dual_relaxed": {
+        "auriga_atom": 35.93,
+        "awomo05": 8.1,
+        "bagel1": 5.11,
+        "era0_5b": 10.05,
+        "gigabrain08": 19.14,
+        "hwm0": 4.88,
+        "rex_m1": 6.15,
+        "sana_robot_ar": 4.42,
+        "simate_beta": 5.22,
+        "vpp2": 4.95,
+        "wall_oss": 16.28,
+        "wsp25": 7.36
+      },
+      "d6b_details": {
+        "auriga_atom": {
+          "n": 50,
+          "relaxed_score": 35.93,
+          "relaxed_sr": 16.0,
+          "by_paradigm": {
+            "asym_hold_move": {
+              "n": 8,
+              "relaxed_score": 90.25,
+              "relaxed_sr": 87.5
+            },
+            "asym_sequential": {
+              "n": 10,
+              "relaxed_score": 23.84,
+              "relaxed_sr": 0.0
+            },
+            "handoff": {
+              "n": 8,
+              "relaxed_score": 31.13,
+              "relaxed_sr": 12.5
+            },
+            "rendezvous": {
+              "n": 16,
+              "relaxed_score": 30.62,
+              "relaxed_sr": 0.0
+            },
+            "sync_dual": {
+              "n": 8,
+              "relaxed_score": 12.15,
+              "relaxed_sr": 0.0
+            }
+          }
+        },
+        "awomo05": {
+          "n": 50,
+          "relaxed_score": 8.1,
+          "relaxed_sr": 0.0,
+          "by_paradigm": {
+            "asym_hold_move": {
+              "n": 8,
+              "relaxed_score": 9.15,
+              "relaxed_sr": 0.0
+            },
+            "asym_sequential": {
+              "n": 10,
+              "relaxed_score": 4.07,
+              "relaxed_sr": 0.0
+            },
+            "handoff": {
+              "n": 8,
+              "relaxed_score": 4.04,
+              "relaxed_sr": 0.0
+            },
+            "rendezvous": {
+              "n": 16,
+              "relaxed_score": 12.51,
+              "relaxed_sr": 0.0
+            },
+            "sync_dual": {
+              "n": 8,
+              "relaxed_score": 7.3,
+              "relaxed_sr": 0.0
+            }
+          }
+        },
+        "bagel1": {
+          "n": 50,
+          "relaxed_score": 5.11,
+          "relaxed_sr": 0.0,
+          "by_paradigm": {
+            "asym_hold_move": {
+              "n": 8,
+              "relaxed_score": 0.0,
+              "relaxed_sr": 0.0
+            },
+            "asym_sequential": {
+              "n": 10,
+              "relaxed_score": 3.72,
+              "relaxed_sr": 0.0
+            },
+            "handoff": {
+              "n": 8,
+              "relaxed_score": 4.94,
+              "relaxed_sr": 0.0
+            },
+            "rendezvous": {
+              "n": 16,
+              "relaxed_score": 6.94,
+              "relaxed_sr": 0.0
+            },
+            "sync_dual": {
+              "n": 8,
+              "relaxed_score": 8.45,
+              "relaxed_sr": 0.0
+            }
+          }
+        },
+        "era0_5b": {
+          "n": 50,
+          "relaxed_score": 10.05,
+          "relaxed_sr": 2.0,
+          "by_paradigm": {
+            "asym_hold_move": {
+              "n": 8,
+              "relaxed_score": 17.22,
+              "relaxed_sr": 12.5
+            },
+            "asym_sequential": {
+              "n": 10,
+              "relaxed_score": 4.02,
+              "relaxed_sr": 0.0
+            },
+            "handoff": {
+              "n": 8,
+              "relaxed_score": 7.36,
+              "relaxed_sr": 0.0
+            },
+            "rendezvous": {
+              "n": 16,
+              "relaxed_score": 11.41,
+              "relaxed_sr": 0.0
+            },
+            "sync_dual": {
+              "n": 8,
+              "relaxed_score": 10.37,
+              "relaxed_sr": 0.0
+            }
+          }
+        },
+        "gigabrain08": {
+          "n": 50,
+          "relaxed_score": 19.14,
+          "relaxed_sr": 0.0,
+          "by_paradigm": {
+            "asym_hold_move": {
+              "n": 8,
+              "relaxed_score": 4.47,
+              "relaxed_sr": 0.0
+            },
+            "asym_sequential": {
+              "n": 10,
+              "relaxed_score": 11.13,
+              "relaxed_sr": 0.0
+            },
+            "handoff": {
+              "n": 8,
+              "relaxed_score": 0.79,
+              "relaxed_sr": 0.0
+            },
+            "rendezvous": {
+              "n": 16,
+              "relaxed_score": 46.22,
+              "relaxed_sr": 0.0
+            },
+            "sync_dual": {
+              "n": 8,
+              "relaxed_score": 8.0,
+              "relaxed_sr": 0.0
+            }
+          }
+        },
+        "hwm0": {
+          "n": 50,
+          "relaxed_score": 4.88,
+          "relaxed_sr": 0.0,
+          "by_paradigm": {
+            "asym_hold_move": {
+              "n": 8,
+              "relaxed_score": 2.97,
+              "relaxed_sr": 0.0
+            },
+            "asym_sequential": {
+              "n": 10,
+              "relaxed_score": 2.25,
+              "relaxed_sr": 0.0
+            },
+            "handoff": {
+              "n": 8,
+              "relaxed_score": 1.51,
+              "relaxed_sr": 0.0
+            },
+            "rendezvous": {
+              "n": 16,
+              "relaxed_score": 6.22,
+              "relaxed_sr": 0.0
+            },
+            "sync_dual": {
+              "n": 8,
+              "relaxed_score": 10.77,
+              "relaxed_sr": 0.0
+            }
+          }
+        },
+        "rex_m1": {
+          "n": 50,
+          "relaxed_score": 6.15,
+          "relaxed_sr": 0.0,
+          "by_paradigm": {
+            "asym_hold_move": {
+              "n": 8,
+              "relaxed_score": 0.0,
+              "relaxed_sr": 0.0
+            },
+            "asym_sequential": {
+              "n": 10,
+              "relaxed_score": 6.52,
+              "relaxed_sr": 0.0
+            },
+            "handoff": {
+              "n": 8,
+              "relaxed_score": 5.05,
+              "relaxed_sr": 0.0
+            },
+            "rendezvous": {
+              "n": 16,
+              "relaxed_score": 7.36,
+              "relaxed_sr": 0.0
+            },
+            "sync_dual": {
+              "n": 8,
+              "relaxed_score": 10.5,
+              "relaxed_sr": 0.0
+            }
+          }
+        },
+        "sana_robot_ar": {
+          "n": 50,
+          "relaxed_score": 4.42,
+          "relaxed_sr": 0.0,
+          "by_paradigm": {
+            "asym_hold_move": {
+              "n": 8,
+              "relaxed_score": 0.15,
+              "relaxed_sr": 0.0
+            },
+            "asym_sequential": {
+              "n": 10,
+              "relaxed_score": 4.07,
+              "relaxed_sr": 0.0
+            },
+            "handoff": {
+              "n": 8,
+              "relaxed_score": 2.14,
+              "relaxed_sr": 0.0
+            },
+            "rendezvous": {
+              "n": 16,
+              "relaxed_score": 5.04,
+              "relaxed_sr": 0.0
+            },
+            "sync_dual": {
+              "n": 8,
+              "relaxed_score": 10.2,
+              "relaxed_sr": 0.0
+            }
+          }
+        },
+        "simate_beta": {
+          "n": 50,
+          "relaxed_score": 5.22,
+          "relaxed_sr": 0.0,
+          "by_paradigm": {
+            "asym_hold_move": {
+              "n": 8,
+              "relaxed_score": 0.02,
+              "relaxed_sr": 0.0
+            },
+            "asym_sequential": {
+              "n": 10,
+              "relaxed_score": 2.13,
+              "relaxed_sr": 0.0
+            },
+            "handoff": {
+              "n": 8,
+              "relaxed_score": 6.59,
+              "relaxed_sr": 0.0
+            },
+            "rendezvous": {
+              "n": 16,
+              "relaxed_score": 5.73,
+              "relaxed_sr": 0.0
+            },
+            "sync_dual": {
+              "n": 8,
+              "relaxed_score": 11.89,
+              "relaxed_sr": 0.0
+            }
+          }
+        },
+        "vpp2": {
+          "n": 50,
+          "relaxed_score": 4.95,
+          "relaxed_sr": 0.0,
+          "by_paradigm": {
+            "asym_hold_move": {
+              "n": 8,
+              "relaxed_score": 0.0,
+              "relaxed_sr": 0.0
+            },
+            "asym_sequential": {
+              "n": 10,
+              "relaxed_score": 4.43,
+              "relaxed_sr": 0.0
+            },
+            "handoff": {
+              "n": 8,
+              "relaxed_score": 4.92,
+              "relaxed_sr": 0.0
+            },
+            "rendezvous": {
+              "n": 16,
+              "relaxed_score": 6.33,
+              "relaxed_sr": 0.0
+            },
+            "sync_dual": {
+              "n": 8,
+              "relaxed_score": 7.8,
+              "relaxed_sr": 0.0
+            }
+          }
+        },
+        "wall_oss": {
+          "n": 50,
+          "relaxed_score": 16.28,
+          "relaxed_sr": 0.0,
+          "by_paradigm": {
+            "asym_hold_move": {
+              "n": 8,
+              "relaxed_score": 11.59,
+              "relaxed_sr": 0.0
+            },
+            "asym_sequential": {
+              "n": 10,
+              "relaxed_score": 2.59,
+              "relaxed_sr": 0.0
+            },
+            "handoff": {
+              "n": 8,
+              "relaxed_score": 55.0,
+              "relaxed_sr": 0.0
+            },
+            "rendezvous": {
+              "n": 16,
+              "relaxed_score": 10.82,
+              "relaxed_sr": 0.0
+            },
+            "sync_dual": {
+              "n": 8,
+              "relaxed_score": 10.26,
+              "relaxed_sr": 0.0
+            }
+          }
+        },
+        "wsp25": {
+          "n": 50,
+          "relaxed_score": 7.36,
+          "relaxed_sr": 0.0,
+          "by_paradigm": {
+            "asym_hold_move": {
+              "n": 8,
+              "relaxed_score": 12.95,
+              "relaxed_sr": 0.0
+            },
+            "asym_sequential": {
+              "n": 10,
+              "relaxed_score": 3.59,
+              "relaxed_sr": 0.0
+            },
+            "handoff": {
+              "n": 8,
+              "relaxed_score": 4.35,
+              "relaxed_sr": 0.0
+            },
+            "rendezvous": {
+              "n": 16,
+              "relaxed_score": 8.35,
+              "relaxed_sr": 0.0
+            },
+            "sync_dual": {
+              "n": 8,
+              "relaxed_score": 7.52,
+              "relaxed_sr": 0.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "total": {
+    "auriga_atom": 45.97,
+    "awomo05": 26.5,
+    "bagel1": 24.36,
+    "era0_5b": 26.08,
+    "gigabrain08": 22.01,
+    "hwm0": 22.96,
+    "rex_m1": 32.44,
+    "sana_robot_ar": 23.09,
+    "simate_beta": 29.62,
+    "vpp2": 26.76,
+    "wall_oss": 38.95,
+    "wsp25": 28.78
+  }
+}

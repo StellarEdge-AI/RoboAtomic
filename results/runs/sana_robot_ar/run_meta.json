@@ -1,0 +1,8 @@
+{
+  "model_name": "sana_robot_ar",
+  "display_name": "SANA-Robot-AR",
+  "checkpoint": "sana-robot-ar-robodojo",
+  "benchmark": "roboatomic-1.0",
+  "prompt_mode": "full",
+  "replan_steps": 16
+}

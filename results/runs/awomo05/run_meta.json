@@ -1,0 +1,8 @@
+{
+  "model_name": "awomo05",
+  "display_name": "Awomo-0.5",
+  "checkpoint": "awomo-0.5-robodojo",
+  "benchmark": "roboatomic-1.0",
+  "prompt_mode": "full",
+  "replan_steps": 16
+}

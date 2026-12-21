@@ -1,0 +1,8 @@
+{
+  "model_name": "vpp2",
+  "display_name": "VPP2",
+  "checkpoint": "vpp2-joint2b-s100000",
+  "benchmark": "roboatomic-1.0",
+  "prompt_mode": "full",
+  "replan_steps": 16
+}

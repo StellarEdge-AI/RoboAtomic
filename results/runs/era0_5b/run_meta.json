@@ -1,0 +1,8 @@
+{
+  "model_name": "era0_5b",
+  "display_name": "Era0-5B",
+  "checkpoint": "era0-5b-robodojo",
+  "benchmark": "roboatomic-1.0",
+  "prompt_mode": "full",
+  "replan_steps": 16
+}
