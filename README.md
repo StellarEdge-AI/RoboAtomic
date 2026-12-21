@@ -10,8 +10,8 @@
 <p>English | <a href="README_zh.md">简体中文</a></p>
 
 <p>
-  <a href="https://roboatomic-benchmark.pages.dev/">Project Page</a> ·
-  <a href="https://roboatomic-benchmark.pages.dev/#leaderboard">Interactive Leaderboard</a> ·
+  <a href="https://auriga.stelledge.com/atom/">Project Page</a> ·
+  <a href="https://auriga.stelledge.com/atom/#leaderboard">Interactive Leaderboard</a> ·
   <a href="docs/INSTALL.md">Sim Setup (Isaac Sim + RoboDojo)</a> ·
   <a href="dojo_bench/examples/POLICY_PROTOCOL.md">Policy Protocol</a> ·
   <a href="docs/PROTOCOL.md">Scoring Spec</a> ·
