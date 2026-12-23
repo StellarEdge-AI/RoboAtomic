@@ -1,0 +1,9 @@
+{
+  "model_name": "pi05_robodojo_60k",
+  "display_name": "Pi0.5 (RoboDojo)",
+  "checkpoint": "Pi05-RoboDojo-60k",
+  "family": "VLA",
+  "benchmark": "roboatomic-1.0",
+  "prompt_mode": "full",
+  "replan_steps": 16
+}

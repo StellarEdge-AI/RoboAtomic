@@ -448,7 +448,11 @@ def _score_models_on_manifest(
     cp_iso = [
         r["key"] for r in cp_rows
         if r["action"] in ("lift", "transport", "release")
-        and all(core_row(m, "contact_primitives", r["key"]).get("has_isolation", "isolation" in core_row(m, "contact_primitives", r["key"])) for m in models)
+        and all(
+            core_row(m, "contact_primitives", r["key"]).get("status") != "scored"
+            or core_row(m, "contact_primitives", r["key"]).get("has_isolation", "isolation" in core_row(m, "contact_primitives", r["key"]))
+            for m in models
+        )
         and core_live([("contact_primitives", r["key"])])
     ]
     d6a_cp = [{m: float(core_ok(m, "contact_primitives", k) and bool((core_row(m, "contact_primitives", k).get("isolation") or {}).get("quiet")) and bool(core_row(m, "contact_primitives", k).get("attained"))) for m in models} for k in cp_iso]

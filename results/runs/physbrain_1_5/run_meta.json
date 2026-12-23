@@ -1,0 +1,9 @@
+{
+  "model_name": "physbrain_1_5",
+  "display_name": "PhysBrain-1.5-VLA-3B",
+  "checkpoint": "PhysBrain-1.5-VLA-3B-RoboDojo",
+  "family": "VLA",
+  "benchmark": "roboatomic-1.0",
+  "prompt_mode": "full",
+  "replan_steps": 16
+}

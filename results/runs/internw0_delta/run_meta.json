@@ -1,0 +1,9 @@
+{
+  "model_name": "internw0_delta",
+  "display_name": "InternW0-Delta",
+  "checkpoint": "InternW0-Delta-RoboDojo",
+  "family": "WAM",
+  "benchmark": "roboatomic-1.0",
+  "prompt_mode": "full",
+  "replan_steps": 10
+}

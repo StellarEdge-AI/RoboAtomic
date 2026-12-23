@@ -1,4 +1,4 @@
-"""Unit and offline-reproduction parity tests for RoboAtomic (718 settings, 6 dimensions, 12 models)."""
+"""Unit and offline-reproduction parity tests for RoboAtomic (718 settings, 6 dimensions, 17 models)."""
 from __future__ import annotations
 
 import json
@@ -13,7 +13,7 @@ from spatial.native import SPATIAL_FULL_PROMPTS, format_spatial_prompt
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 RUNS_DIR = REPO_ROOT / "results" / "runs"
-SCORECARD_PATH = REPO_ROOT / "results" / "scorecard_12models.json"
+SCORECARD_PATH = REPO_ROOT / "results" / "scorecard_17models.json"
 
 
 class TestRoboAtomicBenchmark(unittest.TestCase):
@@ -50,12 +50,12 @@ class TestRoboAtomicBenchmark(unittest.TestCase):
     def test_dual_relaxed_invariants(self):
         dual_relaxed._self_test()
 
-    def test_12model_offline_reproduction_exact_parity(self):
+    def test_17model_offline_reproduction_exact_parity(self):
         self.assertTrue(SCORECARD_PATH.is_file())
         self.assertTrue(RUNS_DIR.is_dir())
         archived = json.loads(SCORECARD_PATH.read_text(encoding="utf-8"))
         run_dirs = sorted(p for p in RUNS_DIR.iterdir() if p.is_dir())
-        self.assertEqual(len(run_dirs), 12)
+        self.assertEqual(len(run_dirs), 17)
 
         rebuilt = score_run_dirs(run_dirs, mode="common")
         self.assertEqual(set(rebuilt["total"].keys()), set(archived["total"].keys()))

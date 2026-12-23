@@ -2,14 +2,19 @@
   "version": "roboatomic-1.0",
   "manifest_version": "roboatomic-1.0",
   "scoring_mode": "common",
-  "snapshot_utc": "2026-12-21T11:08:35+00:00",
+  "snapshot_utc": "2026-12-23T05:30:35+00:00",
   "checkpoints": {
     "auriga_atom": "118_100000",
     "awomo05": "awomo-0.5-robodojo",
     "bagel1": "bagel-robotics-1",
+    "dm05_mem": "DM05-MEM-Robodojo-Sim",
     "era0_5b": "era0-5b-robodojo",
     "gigabrain08": "gigabrain-0.8-wam",
     "hwm0": "hwm-0-preview-robodojo",
+    "internw0_delta": "InternW0-Delta-RoboDojo",
+    "meituan_robotics_0": "Meituan-Robotics-0-RoboDojo",
+    "physbrain_1_5": "PhysBrain-1.5-VLA-3B-RoboDojo",
+    "pi05_robodojo_60k": "Pi05-RoboDojo-60k",
     "rex_m1": "rex-m1-preview",
     "sana_robot_ar": "sana-robot-ar-robodojo",
     "simate_beta": "simate-beta",
@@ -29,9 +34,14 @@
         "auriga_atom": 28.57,
         "awomo05": 23.81,
         "bagel1": 21.43,
+        "dm05_mem": 15.48,
         "era0_5b": 23.81,
         "gigabrain08": 22.62,
         "hwm0": 20.24,
+        "internw0_delta": 27.38,
+        "meituan_robotics_0": 21.43,
+        "physbrain_1_5": 17.86,
+        "pi05_robodojo_60k": 14.29,
         "rex_m1": 25.0,
         "sana_robot_ar": 23.81,
         "simate_beta": 19.05,
@@ -47,9 +57,14 @@
             "auriga_atom": 7.14,
             "awomo05": 7.14,
             "bagel1": 3.57,
+            "dm05_mem": 3.57,
             "era0_5b": 0.0,
             "gigabrain08": 3.57,
             "hwm0": 0.0,
+            "internw0_delta": 0.0,
+            "meituan_robotics_0": 3.57,
+            "physbrain_1_5": 0.0,
+            "pi05_robodojo_60k": 0.0,
             "rex_m1": 0.0,
             "sana_robot_ar": 3.57,
             "simate_beta": 0.0,
@@ -65,9 +80,14 @@
             "auriga_atom": 0.0,
             "awomo05": 0.0,
             "bagel1": 0.0,
+            "dm05_mem": 0.0,
             "era0_5b": 0.0,
             "gigabrain08": 0.0,
             "hwm0": 0.0,
+            "internw0_delta": 0.0,
+            "meituan_robotics_0": 0.0,
+            "physbrain_1_5": 3.57,
+            "pi05_robodojo_60k": 0.0,
             "rex_m1": 0.0,
             "sana_robot_ar": 0.0,
             "simate_beta": 0.0,
@@ -83,9 +103,14 @@
             "auriga_atom": 78.57,
             "awomo05": 64.29,
             "bagel1": 60.71,
+            "dm05_mem": 42.86,
             "era0_5b": 71.43,
             "gigabrain08": 64.29,
             "hwm0": 60.71,
+            "internw0_delta": 82.14,
+            "meituan_robotics_0": 60.71,
+            "physbrain_1_5": 50.0,
+            "pi05_robodojo_60k": 42.86,
             "rex_m1": 75.0,
             "sana_robot_ar": 67.86,
             "simate_beta": 57.14,
@@ -103,9 +128,14 @@
         "auriga_atom": 31.23,
         "awomo05": 20.86,
         "bagel1": 11.55,
+        "dm05_mem": 11.32,
         "era0_5b": 20.63,
         "gigabrain08": 16.44,
         "hwm0": 18.54,
+        "internw0_delta": 26.82,
+        "meituan_robotics_0": 13.14,
+        "physbrain_1_5": 19.21,
+        "pi05_robodojo_60k": 12.13,
         "rex_m1": 19.4,
         "sana_robot_ar": 21.28,
         "simate_beta": 21.24,
@@ -121,9 +151,14 @@
             "auriga_atom": 38.84,
             "awomo05": 18.41,
             "bagel1": 19.37,
+            "dm05_mem": 18.31,
             "era0_5b": 33.68,
             "gigabrain08": 25.43,
             "hwm0": 19.12,
+            "internw0_delta": 32.55,
+            "meituan_robotics_0": 17.48,
+            "physbrain_1_5": 16.69,
+            "pi05_robodojo_60k": 14.4,
             "rex_m1": 33.86,
             "sana_robot_ar": 35.87,
             "simate_beta": 19.13,
@@ -139,9 +174,14 @@
             "auriga_atom": 21.1,
             "awomo05": 42.16,
             "bagel1": 13.94,
+            "dm05_mem": 9.04,
             "era0_5b": 12.09,
             "gigabrain08": 6.36,
             "hwm0": 22.31,
+            "internw0_delta": 41.25,
+            "meituan_robotics_0": 9.67,
+            "physbrain_1_5": 3.27,
+            "pi05_robodojo_60k": 7.72,
             "rex_m1": 1.59,
             "sana_robot_ar": 5.22,
             "simate_beta": 17.21,
@@ -157,9 +197,14 @@
             "auriga_atom": 29.78,
             "awomo05": 8.83,
             "bagel1": 7.9,
+            "dm05_mem": 11.13,
             "era0_5b": 21.67,
             "gigabrain08": 17.36,
             "hwm0": 22.51,
+            "internw0_delta": 15.47,
+            "meituan_robotics_0": 15.67,
+            "physbrain_1_5": 24.76,
+            "pi05_robodojo_60k": 9.82,
             "rex_m1": 23.12,
             "sana_robot_ar": 17.63,
             "simate_beta": 20.22,
@@ -175,9 +220,14 @@
             "auriga_atom": 35.22,
             "awomo05": 14.03,
             "bagel1": 4.98,
+            "dm05_mem": 6.82,
             "era0_5b": 15.09,
             "gigabrain08": 16.61,
             "hwm0": 10.22,
+            "internw0_delta": 17.99,
+            "meituan_robotics_0": 9.73,
+            "physbrain_1_5": 32.14,
+            "pi05_robodojo_60k": 16.59,
             "rex_m1": 19.05,
             "sana_robot_ar": 26.39,
             "simate_beta": 28.4,
@@ -191,9 +241,14 @@
         "auriga_atom": 3.78,
         "awomo05": 0.0,
         "bagel1": 0.84,
+        "dm05_mem": 0.42,
         "era0_5b": 1.68,
         "gigabrain08": 1.26,
         "hwm0": 0.0,
+        "internw0_delta": 2.1,
+        "meituan_robotics_0": 0.0,
+        "physbrain_1_5": 0.42,
+        "pi05_robodojo_60k": 0.0,
         "rex_m1": 1.68,
         "sana_robot_ar": 5.04,
         "simate_beta": 0.0,
@@ -209,9 +264,14 @@
         "auriga_atom": 65.21,
         "awomo05": 47.27,
         "bagel1": 45.47,
+        "dm05_mem": 37.06,
         "era0_5b": 37.73,
         "gigabrain08": 33.5,
         "hwm0": 39.13,
+        "internw0_delta": 45.55,
+        "meituan_robotics_0": 43.79,
+        "physbrain_1_5": 41.18,
+        "pi05_robodojo_60k": 42.39,
         "rex_m1": 47.23,
         "sana_robot_ar": 45.46,
         "simate_beta": 50.84,
@@ -227,9 +287,14 @@
             "auriga_atom": 88.24,
             "awomo05": 52.94,
             "bagel1": 47.06,
+            "dm05_mem": 58.82,
             "era0_5b": 52.94,
             "gigabrain08": 41.18,
             "hwm0": 41.18,
+            "internw0_delta": 41.18,
+            "meituan_robotics_0": 52.94,
+            "physbrain_1_5": 70.59,
+            "pi05_robodojo_60k": 58.82,
             "rex_m1": 70.59,
             "sana_robot_ar": 41.18,
             "simate_beta": 76.47,
@@ -245,9 +310,14 @@
             "auriga_atom": 46.43,
             "awomo05": 32.14,
             "bagel1": 32.14,
+            "dm05_mem": 21.43,
             "era0_5b": 28.57,
             "gigabrain08": 21.43,
             "hwm0": 28.57,
+            "internw0_delta": 57.14,
+            "meituan_robotics_0": 39.29,
+            "physbrain_1_5": 39.29,
+            "pi05_robodojo_60k": 32.14,
             "rex_m1": 21.43,
             "sana_robot_ar": 32.14,
             "simate_beta": 28.57,
@@ -263,9 +333,14 @@
             "auriga_atom": 82.69,
             "awomo05": 69.23,
             "bagel1": 46.15,
+            "dm05_mem": 28.85,
             "era0_5b": 34.62,
             "gigabrain08": 19.23,
             "hwm0": 34.62,
+            "internw0_delta": 40.38,
+            "meituan_robotics_0": 30.77,
+            "physbrain_1_5": 46.15,
+            "pi05_robodojo_60k": 30.77,
             "rex_m1": 40.38,
             "sana_robot_ar": 34.62,
             "simate_beta": 46.15,
@@ -281,9 +356,14 @@
             "auriga_atom": 43.48,
             "awomo05": 34.78,
             "bagel1": 56.52,
+            "dm05_mem": 39.13,
             "era0_5b": 34.78,
             "gigabrain08": 52.17,
             "hwm0": 52.17,
+            "internw0_delta": 43.48,
+            "meituan_robotics_0": 52.17,
+            "physbrain_1_5": 8.7,
+            "pi05_robodojo_60k": 47.83,
             "rex_m1": 56.52,
             "sana_robot_ar": 73.91,
             "simate_beta": 52.17,
@@ -301,9 +381,14 @@
         "auriga_atom": 43.19,
         "awomo05": 22.86,
         "bagel1": 22.33,
+        "dm05_mem": 25.69,
         "era0_5b": 25.58,
         "gigabrain08": 17.36,
         "hwm0": 20.08,
+        "internw0_delta": 28.33,
+        "meituan_robotics_0": 29.28,
+        "physbrain_1_5": 20.44,
+        "pi05_robodojo_60k": 23.47,
         "rex_m1": 34.78,
         "sana_robot_ar": 15.72,
         "simate_beta": 31.78,
@@ -414,6 +499,40 @@
             ]
           }
         },
+        "dm05_mem": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "score": {
+            "mean": 25.69,
+            "std": 0.76,
+            "values": [
+              25.0,
+              25.58,
+              26.5
+            ]
+          },
+          "full_sr": {
+            "mean": 17.33,
+            "std": 1.15,
+            "values": [
+              16.0,
+              18.0,
+              18.0
+            ]
+          },
+          "stage_progress": {
+            "mean": 34.06,
+            "std": 0.92,
+            "values": [
+              34.0,
+              33.17,
+              35.0
+            ]
+          }
+        },
         "era0_5b": {
           "seeds": [
             0,
@@ -513,6 +632,142 @@
               29.17,
               26.67,
               26.67
+            ]
+          }
+        },
+        "internw0_delta": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "score": {
+            "mean": 28.33,
+            "std": 2.0,
+            "values": [
+              26.33,
+              30.33,
+              28.33
+            ]
+          },
+          "full_sr": {
+            "mean": 22.0,
+            "std": 2.0,
+            "values": [
+              20.0,
+              24.0,
+              22.0
+            ]
+          },
+          "stage_progress": {
+            "mean": 34.67,
+            "std": 2.0,
+            "values": [
+              32.67,
+              36.67,
+              34.67
+            ]
+          }
+        },
+        "meituan_robotics_0": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "score": {
+            "mean": 29.28,
+            "std": 0.81,
+            "values": [
+              29.08,
+              30.17,
+              28.58
+            ]
+          },
+          "full_sr": {
+            "mean": 20.0,
+            "std": 0.0,
+            "values": [
+              20.0,
+              20.0,
+              20.0
+            ]
+          },
+          "stage_progress": {
+            "mean": 38.56,
+            "std": 1.62,
+            "values": [
+              38.17,
+              40.33,
+              37.17
+            ]
+          }
+        },
+        "physbrain_1_5": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "score": {
+            "mean": 20.44,
+            "std": 1.26,
+            "values": [
+              19.0,
+              21.33,
+              21.0
+            ]
+          },
+          "full_sr": {
+            "mean": 11.33,
+            "std": 1.15,
+            "values": [
+              10.0,
+              12.0,
+              12.0
+            ]
+          },
+          "stage_progress": {
+            "mean": 29.56,
+            "std": 1.39,
+            "values": [
+              28.0,
+              30.67,
+              30.0
+            ]
+          }
+        },
+        "pi05_robodojo_60k": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "score": {
+            "mean": 23.47,
+            "std": 1.76,
+            "values": [
+              22.58,
+              22.33,
+              25.5
+            ]
+          },
+          "full_sr": {
+            "mean": 14.67,
+            "std": 1.15,
+            "values": [
+              14.0,
+              14.0,
+              16.0
+            ]
+          },
+          "stage_progress": {
+            "mean": 32.28,
+            "std": 2.37,
+            "values": [
+              31.17,
+              30.67,
+              35.0
             ]
           }
         },
@@ -729,9 +984,14 @@
         "auriga_atom": 74.54,
         "awomo05": 19.56,
         "bagel1": 29.86,
+        "dm05_mem": 22.34,
         "era0_5b": 30.09,
         "gigabrain08": 22.34,
         "hwm0": 28.59,
+        "internw0_delta": 48.61,
+        "meituan_robotics_0": 38.43,
+        "physbrain_1_5": 14.47,
+        "pi05_robodojo_60k": 20.6,
         "rex_m1": 68.86,
         "sana_robot_ar": 3.94,
         "simate_beta": 44.56,
@@ -956,6 +1216,78 @@
             }
           }
         },
+        "dm05_mem": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "macro_joint_sr": {
+            "mean": 22.34,
+            "std": 4.28,
+            "values": [
+              27.08,
+              21.18,
+              18.75
+            ]
+          },
+          "macro_retention": {
+            "mean": 47.18,
+            "std": 6.2,
+            "values": [
+              54.17,
+              42.36,
+              45.0
+            ]
+          },
+          "clean_control_sr": {
+            "mean": 47.22,
+            "std": 4.81,
+            "values": [
+              50.0,
+              50.0,
+              41.67
+            ]
+          },
+          "by_stage_retention": {
+            "photometric": {
+              "mean": 69.26,
+              "std": 9.71,
+              "values": [
+                66.67,
+                61.11,
+                80.0
+              ]
+            },
+            "table_texture": {
+              "mean": 58.33,
+              "std": 14.43,
+              "values": [
+                75.0,
+                50.0,
+                50.0
+              ]
+            },
+            "distractors": {
+              "mean": 52.22,
+              "std": 13.47,
+              "values": [
+                66.67,
+                50.0,
+                40.0
+              ]
+            },
+            "camera_jitter": {
+              "mean": 8.89,
+              "std": 0.96,
+              "values": [
+                8.33,
+                8.33,
+                10.0
+              ]
+            }
+          }
+        },
         "era0_5b": {
           "seeds": [
             0,
@@ -1168,6 +1500,294 @@
                 10.0,
                 16.67,
                 20.0
+              ]
+            }
+          }
+        },
+        "internw0_delta": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "macro_joint_sr": {
+            "mean": 48.61,
+            "std": 4.69,
+            "values": [
+              48.96,
+              53.12,
+              43.75
+            ]
+          },
+          "macro_retention": {
+            "mean": 92.16,
+            "std": 5.3,
+            "values": [
+              97.92,
+              91.07,
+              87.5
+            ]
+          },
+          "clean_control_sr": {
+            "mean": 52.78,
+            "std": 4.81,
+            "values": [
+              50.0,
+              58.33,
+              50.0
+            ]
+          },
+          "by_stage_retention": {
+            "photometric": {
+              "mean": 100.0,
+              "std": 0.0,
+              "values": [
+                100.0,
+                100.0,
+                100.0
+              ]
+            },
+            "table_texture": {
+              "mean": 86.9,
+              "std": 4.3,
+              "values": [
+                91.67,
+                85.71,
+                83.33
+              ]
+            },
+            "distractors": {
+              "mean": 84.13,
+              "std": 16.72,
+              "values": [
+                100.0,
+                85.71,
+                66.67
+              ]
+            },
+            "camera_jitter": {
+              "mean": 97.62,
+              "std": 4.12,
+              "values": [
+                100.0,
+                92.86,
+                100.0
+              ]
+            }
+          }
+        },
+        "meituan_robotics_0": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "macro_joint_sr": {
+            "mean": 38.43,
+            "std": 1.78,
+            "values": [
+              36.46,
+              38.89,
+              39.93
+            ]
+          },
+          "macro_retention": {
+            "mean": 60.24,
+            "std": 2.11,
+            "values": [
+              62.5,
+              58.33,
+              59.89
+            ]
+          },
+          "clean_control_sr": {
+            "mean": 63.89,
+            "std": 4.82,
+            "values": [
+              58.33,
+              66.67,
+              66.67
+            ]
+          },
+          "by_stage_retention": {
+            "photometric": {
+              "mean": 97.22,
+              "std": 2.41,
+              "values": [
+                100.0,
+                95.83,
+                95.83
+              ]
+            },
+            "table_texture": {
+              "mean": 86.9,
+              "std": 1.03,
+              "values": [
+                85.71,
+                87.5,
+                87.5
+              ]
+            },
+            "distractors": {
+              "mean": 52.38,
+              "std": 4.12,
+              "values": [
+                57.14,
+                50.0,
+                50.0
+              ]
+            },
+            "camera_jitter": {
+              "mean": 4.46,
+              "std": 3.89,
+              "values": [
+                7.14,
+                0.0,
+                6.25
+              ]
+            }
+          }
+        },
+        "physbrain_1_5": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "macro_joint_sr": {
+            "mean": 14.47,
+            "std": 2.32,
+            "values": [
+              15.98,
+              15.62,
+              11.8
+            ]
+          },
+          "macro_retention": {
+            "mean": 47.34,
+            "std": 0.53,
+            "values": [
+              47.92,
+              46.88,
+              47.22
+            ]
+          },
+          "clean_control_sr": {
+            "mean": 30.55,
+            "std": 4.81,
+            "values": [
+              33.33,
+              33.33,
+              25.0
+            ]
+          },
+          "by_stage_retention": {
+            "photometric": {
+              "mean": 93.52,
+              "std": 5.78,
+              "values": [
+                91.67,
+                100.0,
+                88.89
+              ]
+            },
+            "table_texture": {
+              "mean": 59.72,
+              "std": 8.67,
+              "values": [
+                50.0,
+                62.5,
+                66.67
+              ]
+            },
+            "distractors": {
+              "mean": 36.11,
+              "std": 12.73,
+              "values": [
+                50.0,
+                25.0,
+                33.33
+              ]
+            },
+            "camera_jitter": {
+              "mean": 0.0,
+              "std": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "pi05_robodojo_60k": {
+          "seeds": [
+            0,
+            1,
+            2
+          ],
+          "macro_joint_sr": {
+            "mean": 20.6,
+            "std": 2.44,
+            "values": [
+              18.05,
+              22.91,
+              20.84
+            ]
+          },
+          "macro_retention": {
+            "mean": 57.64,
+            "std": 9.84,
+            "values": [
+              54.17,
+              68.75,
+              50.0
+            ]
+          },
+          "clean_control_sr": {
+            "mean": 36.11,
+            "std": 4.82,
+            "values": [
+              33.33,
+              33.33,
+              41.67
+            ]
+          },
+          "by_stage_retention": {
+            "photometric": {
+              "mean": 67.22,
+              "std": 7.52,
+              "values": [
+                66.67,
+                75.0,
+                60.0
+              ]
+            },
+            "table_texture": {
+              "mean": 46.67,
+              "std": 13.77,
+              "values": [
+                37.5,
+                62.5,
+                40.0
+              ]
+            },
+            "distractors": {
+              "mean": 55.0,
+              "std": 18.03,
+              "values": [
+                50.0,
+                75.0,
+                40.0
+              ]
+            },
+            "camera_jitter": {
+              "mean": 61.67,
+              "std": 1.44,
+              "values": [
+                62.5,
+                62.5,
+                60.0
               ]
             }
           }
@@ -1608,9 +2228,14 @@
         "auriga_atom": 42.34,
         "awomo05": 19.59,
         "bagel1": 17.02,
+        "dm05_mem": 17.85,
         "era0_5b": 19.94,
         "gigabrain08": 18.95,
         "hwm0": 12.57,
+        "internw0_delta": 20.77,
+        "meituan_robotics_0": 22.88,
+        "physbrain_1_5": 20.98,
+        "pi05_robodojo_60k": 15.1,
         "rex_m1": 16.29,
         "sana_robot_ar": 17.08,
         "simate_beta": 15.6,
@@ -1622,9 +2247,14 @@
         "auriga_atom": 48.75,
         "awomo05": 31.07,
         "bagel1": 28.93,
+        "dm05_mem": 31.34,
         "era0_5b": 29.82,
         "gigabrain08": 18.75,
         "hwm0": 20.27,
+        "internw0_delta": 32.68,
+        "meituan_robotics_0": 33.93,
+        "physbrain_1_5": 32.95,
+        "pi05_robodojo_60k": 22.05,
         "rex_m1": 26.43,
         "sana_robot_ar": 29.73,
         "simate_beta": 25.98,
@@ -1636,9 +2266,14 @@
         "auriga_atom": 35.93,
         "awomo05": 8.1,
         "bagel1": 5.11,
+        "dm05_mem": 4.37,
         "era0_5b": 10.05,
         "gigabrain08": 19.14,
         "hwm0": 4.88,
+        "internw0_delta": 8.86,
+        "meituan_robotics_0": 11.84,
+        "physbrain_1_5": 9.01,
+        "pi05_robodojo_60k": 8.15,
         "rex_m1": 6.15,
         "sana_robot_ar": 4.42,
         "simate_beta": 5.22,
@@ -1743,6 +2378,38 @@
             }
           }
         },
+        "dm05_mem": {
+          "n": 50,
+          "relaxed_score": 4.37,
+          "relaxed_sr": 0.0,
+          "by_paradigm": {
+            "asym_hold_move": {
+              "n": 8,
+              "relaxed_score": 0.01,
+              "relaxed_sr": 0.0
+            },
+            "asym_sequential": {
+              "n": 10,
+              "relaxed_score": 4.77,
+              "relaxed_sr": 0.0
+            },
+            "handoff": {
+              "n": 8,
+              "relaxed_score": 1.99,
+              "relaxed_sr": 0.0
+            },
+            "rendezvous": {
+              "n": 16,
+              "relaxed_score": 4.85,
+              "relaxed_sr": 0.0
+            },
+            "sync_dual": {
+              "n": 8,
+              "relaxed_score": 9.62,
+              "relaxed_sr": 0.0
+            }
+          }
+        },
         "era0_5b": {
           "n": 50,
           "relaxed_score": 10.05,
@@ -1835,6 +2502,134 @@
             "sync_dual": {
               "n": 8,
               "relaxed_score": 10.77,
+              "relaxed_sr": 0.0
+            }
+          }
+        },
+        "internw0_delta": {
+          "n": 50,
+          "relaxed_score": 8.86,
+          "relaxed_sr": 0.0,
+          "by_paradigm": {
+            "asym_hold_move": {
+              "n": 8,
+              "relaxed_score": 0.0,
+              "relaxed_sr": 0.0
+            },
+            "asym_sequential": {
+              "n": 10,
+              "relaxed_score": 4.09,
+              "relaxed_sr": 0.0
+            },
+            "handoff": {
+              "n": 8,
+              "relaxed_score": 2.01,
+              "relaxed_sr": 0.0
+            },
+            "rendezvous": {
+              "n": 16,
+              "relaxed_score": 18.95,
+              "relaxed_sr": 0.0
+            },
+            "sync_dual": {
+              "n": 8,
+              "relaxed_score": 10.37,
+              "relaxed_sr": 0.0
+            }
+          }
+        },
+        "meituan_robotics_0": {
+          "n": 50,
+          "relaxed_score": 11.84,
+          "relaxed_sr": 0.0,
+          "by_paradigm": {
+            "asym_hold_move": {
+              "n": 8,
+              "relaxed_score": 0.01,
+              "relaxed_sr": 0.0
+            },
+            "asym_sequential": {
+              "n": 10,
+              "relaxed_score": 7.8,
+              "relaxed_sr": 0.0
+            },
+            "handoff": {
+              "n": 8,
+              "relaxed_score": 5.78,
+              "relaxed_sr": 0.0
+            },
+            "rendezvous": {
+              "n": 16,
+              "relaxed_score": 24.18,
+              "relaxed_sr": 0.0
+            },
+            "sync_dual": {
+              "n": 8,
+              "relaxed_score": 10.13,
+              "relaxed_sr": 0.0
+            }
+          }
+        },
+        "physbrain_1_5": {
+          "n": 50,
+          "relaxed_score": 9.01,
+          "relaxed_sr": 0.0,
+          "by_paradigm": {
+            "asym_hold_move": {
+              "n": 8,
+              "relaxed_score": 13.56,
+              "relaxed_sr": 0.0
+            },
+            "asym_sequential": {
+              "n": 10,
+              "relaxed_score": 3.83,
+              "relaxed_sr": 0.0
+            },
+            "handoff": {
+              "n": 8,
+              "relaxed_score": 3.67,
+              "relaxed_sr": 0.0
+            },
+            "rendezvous": {
+              "n": 16,
+              "relaxed_score": 12.13,
+              "relaxed_sr": 0.0
+            },
+            "sync_dual": {
+              "n": 8,
+              "relaxed_score": 10.06,
+              "relaxed_sr": 0.0
+            }
+          }
+        },
+        "pi05_robodojo_60k": {
+          "n": 50,
+          "relaxed_score": 8.15,
+          "relaxed_sr": 0.0,
+          "by_paradigm": {
+            "asym_hold_move": {
+              "n": 8,
+              "relaxed_score": 3.42,
+              "relaxed_sr": 0.0
+            },
+            "asym_sequential": {
+              "n": 10,
+              "relaxed_score": 1.16,
+              "relaxed_sr": 0.0
+            },
+            "handoff": {
+              "n": 8,
+              "relaxed_score": 9.28,
+              "relaxed_sr": 0.0
+            },
+            "rendezvous": {
+              "n": 16,
+              "relaxed_score": 13.0,
+              "relaxed_sr": 0.0
+            },
+            "sync_dual": {
+              "n": 8,
+              "relaxed_score": 10.78,
               "relaxed_sr": 0.0
             }
           }
@@ -2038,9 +2833,14 @@
     "auriga_atom": 45.97,
     "awomo05": 26.5,
     "bagel1": 24.36,
+    "dm05_mem": 21.66,
     "era0_5b": 26.08,
     "gigabrain08": 22.01,
     "hwm0": 22.96,
+    "internw0_delta": 31.84,
+    "meituan_robotics_0": 27.41,
+    "physbrain_1_5": 23.47,
+    "pi05_robodojo_60k": 21.65,
     "rex_m1": 32.44,
     "sana_robot_ar": 23.09,
     "simate_beta": 29.62,

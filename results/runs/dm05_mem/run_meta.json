@@ -1,0 +1,9 @@
+{
+  "model_name": "dm05_mem",
+  "display_name": "DM0.5-MEM",
+  "checkpoint": "DM05-MEM-Robodojo-Sim",
+  "family": "VLA",
+  "benchmark": "roboatomic-1.0",
+  "prompt_mode": "full",
+  "replan_steps": 16
+}

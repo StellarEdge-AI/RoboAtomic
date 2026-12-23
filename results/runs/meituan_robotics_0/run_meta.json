@@ -1,0 +1,9 @@
+{
+  "model_name": "meituan_robotics_0",
+  "display_name": "Meituan-Robotics-0",
+  "checkpoint": "Meituan-Robotics-0-RoboDojo",
+  "family": "VLA",
+  "benchmark": "roboatomic-1.0",
+  "prompt_mode": "full",
+  "replan_steps": 16
+}

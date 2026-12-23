@@ -10,8 +10,8 @@
 <p>English | <a href="README_zh.md">简体中文</a></p>
 
 <p>
-  <a href="https://auriga.stelledge.com/atom/">Project Page</a> ·
-  <a href="https://auriga.stelledge.com/atom/#leaderboard">Interactive Leaderboard</a> ·
+  <a href="https://auriga.stelledge.com/roboatomic/">Project Page</a> ·
+  <a href="https://auriga.stelledge.com/roboatomic/#leaderboard">Interactive Leaderboard</a> ·
   <a href="docs/INSTALL.md">Sim Setup (Isaac Sim + RoboDojo)</a> ·
   <a href="dojo_bench/examples/POLICY_PROTOCOL.md">Policy Protocol</a> ·
   <a href="docs/PROTOCOL.md">Scoring Spec</a> ·
@@ -19,16 +19,16 @@
 </p>
 
 <p>
-  <a href="results/scorecard_12models.json"><img src="https://img.shields.io/badge/Suite-718%20Settings%20%7C%206%20Dims-1d3f72?style=flat-square" alt="RoboAtomic 718 Settings"/></a>
+  <a href="results/scorecard_17models.json"><img src="https://img.shields.io/badge/Suite-718%20Settings%20%7C%206%20Dims-1d3f72?style=flat-square" alt="RoboAtomic 718 Settings"/></a>
   <a href="#-benchmark-suite--six-dimension-protocol"><img src="https://img.shields.io/badge/Physics-250%20Hz%20PhysX%20%7C%2025%20Hz%20Ctrl-0f766e?style=flat-square" alt="Physics Clock"/></a>
-  <a href="#-official-12-model-leaderboard"><img src="https://img.shields.io/badge/Evaluated-12%20Policies%20(5%20VLA%20%2B%207%20WAM)-2563eb?style=flat-square" alt="12 Policies"/></a>
+  <a href="#-official-17-model-leaderboard"><img src="https://img.shields.io/badge/Evaluated-17%20Policies%20(9%20VLA%20%2B%208%20WAM)-2563eb?style=flat-square" alt="17 Policies"/></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.10%2B-3776ab?style=flat-square" alt="Python 3.10+"/></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-c98c32?style=flat-square" alt="MIT License"/></a>
 </p>
 
 <img src="assets/bench_statistics.png" alt="RoboAtomic Track-to-Dimension Mapping and Sample Composition (718 Settings / Policy)" width="100%" />
 
-<p><em>RoboAtomic track-to-dimension mapping and sample composition: 6 capability dimensions (D1–D6), 4 evaluation tracks, 14 task sub-categories, 718 settings/policy (8,616 audited trials).</em></p>
+<p><em>RoboAtomic track-to-dimension mapping and sample composition: 6 capability dimensions (D1–D6), 4 evaluation tracks, 14 task sub-categories, 718 settings/policy (12,206+ audited trials across 17 generalist policies).</em></p>
 
 </div>
 
@@ -37,7 +37,7 @@
 ## 📚 Contents
 
 - [Overview & Highlights](#-overview--highlights)
-- [Official 12-Model Leaderboard](#-official-12-model-leaderboard)
+- [Official 17-Model Leaderboard](#-official-17-model-leaderboard)
 - [60-Second Offline Reproduction (CPU Only)](#-60-second-offline-reproduction-cpu-only)
 - [10-Minute External Policy Onboarding](#-10-minute-external-policy-onboarding)
 - [Benchmark Suite & Six-Dimension Protocol](#-benchmark-suite--six-dimension-protocol)
@@ -57,11 +57,11 @@
 - **3-Seed Multi-Stage Replication**: Both **D4 Long-Horizon** (`50 × 3 = 150` trials/model) and **D5 Visual Stress** (`108 × 3 = 324` trials/model) report 3-seed `mean ± std`.
 - **100% Standardized Full-Prompt Tracks I & II**: Three-line hierarchical prompts (`Global Task` / `Sub Task` / `Atom Task`) across Track I Core (`2,640/2,640`, zero prep drops) and Track II Spatial Precision (`DOJO_BENCH_PROMPT_MODE=full`).
 - **Model-Agnostic WebSocket Hub**: Plug in any VLA or World Action Model (WAM) in 10 minutes without editing benchmark code ([`POLICY_PROTOCOL.md`](dojo_bench/examples/POLICY_PROTOCOL.md)).
-- **Sub-Second CPU Reproducibility**: Complete case-level JSON logs for all 12 evaluated policies ship in [`results/runs/`](results/runs/) for `< 1s` offline verification.
+- **Sub-Second CPU Reproducibility**: Complete case-level JSON logs for all 17 evaluated policies ship in [`results/runs/`](results/runs/) for `< 1s` offline verification.
 
 ---
 
-## 🏆 Official 12-Model Leaderboard
+## 🏆 Official 17-Model Leaderboard
 
 > **Manifest**: `roboatomic-1.0` (`718 settings / policy`, `+ 3-seed D4 & D5`) · **Denominator**: Shared clean common denominator; execution aborts count as `0`.
 > **Recompute offline in `< 1s` (CPU)**: `dojo-bench score --runs-root results/runs --format markdown`
@@ -71,17 +71,22 @@
 | **1** | **Auriga-Atom (Ours)** (`auriga_atom`) | VLA | **45.97** | **28.57** | **31.23** | **65.21** | **43.19 ± 3.91** | **74.54 ± 4.66** | **42.34** | **48.75** | **35.93** |
 | **2** | **Wall-OSS** (`wall_oss`) | VLA | **38.95** | **28.57** | 28.12 | 55.82 | 41.53 ± 3.06 | 64.93 ± 1.39 | 25.77 | 35.27 | 16.28 |
 | **3** | **Rex-M1-preview** (`rex_m1`) | VLA | **32.44** | 25.00 | 19.40 | 47.23 | 34.78 ± 0.84 | 68.86 ± 4.99 | 16.29 | 26.43 | 6.15 |
-| **4** | **Simate-beta** (`simate_beta`) | VLA | **29.62** | 19.05 | 21.24 | 50.84 | 31.78 ± 1.88 | 44.56 ± 4.07 | 15.60 | 25.98 | 5.22 |
-| **5** | **WorldScape-2.5** (`wsp25`) | WAM | **28.78** | 26.19 | 24.22 | 43.44 | 27.72 ± 1.34 | 41.78 ± 4.32 | 14.93 | 22.50 | 7.36 |
-| **6** | **VPP2** (`vpp2`) | WAM | **26.76** | 22.62 | 9.49 | 51.19 | 26.94 ± 0.20 | 37.15 ± 1.25 | 17.39 | 29.82 | 4.95 |
-| **7** | **Awomo-0.5** (`awomo05`) | WAM | **26.50** | 23.81 | 20.86 | 47.27 | 22.86 ± 1.25 | 19.56 ± 2.09 | 19.59 | 31.07 | 8.10 |
-| **8** | **Era0-5B** (`era0_5b`) | VLA | **26.08** | 23.81 | 20.63 | 37.73 | 25.58 ± 2.42 | 30.09 ± 2.51 | 19.94 | 29.82 | 10.05 |
-| **9** | **Bagel-1** (`bagel1`) | WAM | **24.36** | 21.43 | 11.55 | 45.47 | 22.33 ± 0.88 | 29.86 ± 1.20 | 17.02 | 28.93 | 5.11 |
-| **10** | **SANA-Robot-AR** (`sana_robot_ar`) | WAM | **23.09** | 23.81 | 21.28 | 45.46 | 15.72 ± 0.42 | 3.94 ± 3.43 | 17.08 | 29.73 | 4.42 |
-| **11** | **HWM-0** (`hwm0`) | WAM | **22.96** | 20.24 | 18.54 | 39.13 | 20.08 ± 1.30 | 28.59 ± 1.00 | 12.57 | 20.27 | 4.88 |
-| **12** | **GigaBrain-0.8** (`gigabrain08`) | WAM | **22.01** | 22.62 | 16.44 | 33.50 | 17.36 ± 1.46 | 22.34 ± 1.45 | 18.95 | 18.75 | 19.14 |
+| **4** | **InternW0-Delta** (`internw0_delta`) | WAM | **31.84** | 27.38 | 26.82 | 45.55 | 28.33 ± 2.00 | 48.61 ± 4.69 | 20.77 | 32.68 | 8.86 |
+| **5** | **Simate-beta** (`simate_beta`) | VLA | **29.62** | 19.05 | 21.24 | 50.84 | 31.78 ± 1.88 | 44.56 ± 4.07 | 15.60 | 25.98 | 5.22 |
+| **6** | **WorldScape-2.5** (`wsp25`) | WAM | **28.78** | 26.19 | 24.22 | 43.44 | 27.72 ± 1.34 | 41.78 ± 4.32 | 14.93 | 22.50 | 7.36 |
+| **7** | **Meituan-Robotics-0** (`meituan_robotics_0`) | VLA | **27.41** | 21.43 | 13.14 | 43.79 | 29.28 ± 0.81 | 38.43 ± 1.78 | 22.88 | 33.93 | 11.84 |
+| **8** | **VPP2** (`vpp2`) | WAM | **26.76** | 22.62 | 9.49 | 51.19 | 26.94 ± 0.20 | 37.15 ± 1.25 | 17.39 | 29.82 | 4.95 |
+| **9** | **Awomo-0.5** (`awomo05`) | WAM | **26.50** | 23.81 | 20.86 | 47.27 | 22.86 ± 1.25 | 19.56 ± 2.09 | 19.59 | 31.07 | 8.10 |
+| **10** | **Era0-5B** (`era0_5b`) | VLA | **26.08** | 23.81 | 20.63 | 37.73 | 25.58 ± 2.42 | 30.09 ± 2.51 | 19.94 | 29.82 | 10.05 |
+| **11** | **Bagel-1** (`bagel1`) | WAM | **24.36** | 21.43 | 11.55 | 45.47 | 22.33 ± 0.88 | 29.86 ± 1.20 | 17.02 | 28.93 | 5.11 |
+| **12** | **PhysBrain-1.5-VLA-3B** (`physbrain_1_5`) | VLA | **23.47** | 17.86 | 19.21 | 41.18 | 20.44 ± 1.26 | 14.47 ± 2.32 | 20.98 | 32.95 | 9.01 |
+| **13** | **SANA-Robot-AR** (`sana_robot_ar`) | WAM | **23.09** | 23.81 | 21.28 | 45.46 | 15.72 ± 0.42 | 3.94 ± 3.43 | 17.08 | 29.73 | 4.42 |
+| **14** | **HWM-0** (`hwm0`) | WAM | **22.96** | 20.24 | 18.54 | 39.13 | 20.08 ± 1.30 | 28.59 ± 1.00 | 12.57 | 20.27 | 4.88 |
+| **15** | **GigaBrain-0.8** (`gigabrain08`) | WAM | **22.01** | 22.62 | 16.44 | 33.50 | 17.36 ± 1.46 | 22.34 ± 1.45 | 18.95 | 18.75 | 19.14 |
+| **16** | **DM0.5-MEM** (`dm05_mem`) | VLA | **21.66** | 15.48 | 11.32 | 37.06 | 25.69 ± 0.76 | 22.34 ± 4.28 | 17.85 | 31.34 | 4.37 |
+| **17** | **Pi0.5 (RoboDojo)** (`pi05_robodojo_60k`) | VLA | **21.65** | 14.29 | 12.13 | 42.39 | 23.47 ± 1.76 | 20.60 ± 2.44 | 15.10 | 22.05 | 8.15 |
 
-> *Notes*: All 12 policies are scored on `220/220` Track I Core trials (zero prep drops), `238/240` Track II Full-Prompt Spatial trials, `3 × 50` Track III Long-Horizon trials, `50` Relaxed Dual-Arm trials, and `3 × 108` Track IV Visual Stress trials.
+> *Notes*: All 17 policies are scored on `220/220` Track I Core trials (zero prep drops), `238/240` Track II Full-Prompt Spatial trials, `3 × 50` Track III Long-Horizon trials, `50` Relaxed Dual-Arm trials, and `3 × 108` Track IV Visual Stress trials.
 
 <details>
 <summary><b>📊 View 12-Model Scorecard & Capability Profile Figure</b></summary>
@@ -113,7 +118,7 @@ pip install -e .
 dojo-bench validate
 # -> [OK] roboatomic-1.0 valid: {'verb_switch': 140, 'contact_primitives': 80, 'spatial': 240, 'long_dual': 150, 'visual_stress': 108, 'total': 718}
 
-# 4. Recompute the complete 12-model Six-Dimension leaderboard (< 1s)
+# 4. Recompute the complete 17-model Six-Dimension leaderboard (< 1s)
 dojo-bench score --runs-root results/runs --format markdown
 
 # 5. Score any single policy independently (zero reference model required)
@@ -227,8 +232,8 @@ RoboAtomic/
 ├── scoring/
 │   └── placement.py                 # Placement task definitions shared by Track III
 ├── results/
-│   ├── scorecard_12models.json      # Generated 12-model 6-dimension scorecard JSON
-│   └── runs/                        # Complete case-level JSON logs for all 12 evaluated policies
+│   ├── scorecard_17models.json      # Generated 17-model 6-dimension scorecard JSON
+│   └── runs/                        # Complete case-level JSON logs for all 17 evaluated policies
 ├── Dockerfile                       # Headless GPU container recipe (Isaac Sim 5.1 + RoboAtomic)
 ├── .github/workflows/ci.yml         # Automated CPU CI (manifest, scorer, unit tests)
 ├── CONTRIBUTING.md                  # External policy onboarding & PR checklist
@@ -242,7 +247,7 @@ RoboAtomic/
 ## ✅ Testing & Verification
 
 ```bash
-# 1. Validate manifest & recompute 12-model scorecard
+# 1. Validate manifest & recompute 17-model scorecard
 dojo-bench validate
 dojo-bench score --runs-root results/runs --format markdown
 

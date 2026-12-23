@@ -10,8 +10,8 @@
 <p><a href="README.md">English</a> | 简体中文</p>
 
 <p>
-  <a href="https://roboatomic-benchmark.pages.dev/">项目主页</a> ·
-  <a href="https://roboatomic-benchmark.pages.dev/#leaderboard">在线交互榜单</a> ·
+  <a href="https://auriga.stelledge.com/roboatomic/">项目主页</a> ·
+  <a href="https://auriga.stelledge.com/roboatomic/#leaderboard">在线交互榜单</a> ·
   <a href="docs/INSTALL.md">仿真环境安装指南</a> ·
   <a href="dojo_bench/examples/POLICY_PROTOCOL.md">WebSocket 协议</a> ·
   <a href="docs/PROTOCOL.md">物理评分细则</a> ·
@@ -19,16 +19,16 @@
 </p>
 
 <p>
-  <a href="results/scorecard_12models.json"><img src="https://img.shields.io/badge/Suite-718%20Settings%20%7C%206%20Dims-1d3f72?style=flat-square" alt="RoboAtomic 718 Settings"/></a>
+  <a href="results/scorecard_17models.json"><img src="https://img.shields.io/badge/Suite-718%20Settings%20%7C%206%20Dims-1d3f72?style=flat-square" alt="RoboAtomic 718 Settings"/></a>
   <a href="#-评测轨道与六维评分体系"><img src="https://img.shields.io/badge/Physics-250%20Hz%20PhysX%20%7C%2025%20Hz%20Ctrl-0f766e?style=flat-square" alt="Physics Clock"/></a>
-  <a href="#-官方-12-模型六维总榜"><img src="https://img.shields.io/badge/Evaluated-12%20Policies%20(5%20VLA%20%2B%207%20WAM)-2563eb?style=flat-square" alt="12 Policies"/></a>
+  <a href="#-官方-17-模型六维总榜"><img src="https://img.shields.io/badge/Evaluated-17%20Policies%20(9%20VLA%20%2B%208%20WAM)-2563eb?style=flat-square" alt="17 Policies"/></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.10%2B-3776ab?style=flat-square" alt="Python 3.10+"/></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-c98c32?style=flat-square" alt="MIT License"/></a>
 </p>
 
 <img src="assets/bench_statistics.png" alt="RoboAtomic 四轨道与六维能力映射及 718 样本构成" width="100%" />
 
-<p><em>RoboAtomic 四轨道与六大能力维度（D1–D6）映射及 14 类子任务样本构成：每策略 718 个设置（共 8,616 局审计轨迹）、250 Hz 双臂 PhysX 仿真与零 LLM 纯物理评分。</em></p>
+<p><em>RoboAtomic 四轨道与六大能力维度（D1–D6）映射及 14 类子任务样本构成：每策略 718 个设置（17 个通用策略共 12,206+ 局审计轨迹）、250 Hz 双臂 PhysX 仿真与零 LLM 纯物理评分。</em></p>
 
 </div>
 
@@ -37,7 +37,7 @@
 ## 📚 目录
 
 - [简介与核心亮点](#-简介与核心亮点)
-- [官方 12 模型六维总榜](#-官方-12-模型六维总榜)
+- [官方 17 模型六维总榜](#-官方-17-模型六维总榜)
 - [60 秒纯 CPU 离线复现](#-60-秒纯-cpu-离线复现)
 - [10 分钟接入外部策略](#-10-分钟接入外部策略)
 - [评测轨道与六维评分体系](#-评测轨道与六维评分体系)
@@ -54,11 +54,11 @@
 - **718 设置全覆盖**：Track I 核心原子能力（`verb_switch` 140 + `contact_primitives` 80 = `220`）+ Track II 全量三行提示空间精度（`240`）+ Track III 长程与主动双臂（`150`）+ Track IV 四阶段 3D/2D 视觉压力测试（`108`）。
 - **多随机种子复测（3 Seeds）**：**D4 长程**（`50 × 3 = 150` 局/模型）与 **D5 视觉鲁棒性**（`108 × 3 = 324` 局/模型）均完成 3 种子复测并报告 `均值 ± 标准差`。
 - **100% 统一三行 Full-Prompt 轨道 I & II**：Track I Core（`2,640/2,640` 零准备剔除）与 Track II 空间精度全部统一采用标准三行层次化指令（`Global Task` / `Sub Task` / `Atom Task`）。
-- **1 秒单 CPU 离线完全复现**：全部 12 个模型（`Auriga-Atom` + 11 个外部 VLA/WAM 基线）的逐局 JSON 日志归档于 [`results/runs/`](results/runs/)，开箱即复算。
+- **1 秒单 CPU 离线完全复现**：全部 17 个模型（`Auriga-Atom` + 16 个外部 VLA/WAM 基线）的逐局 JSON 日志归档于 [`results/runs/`](results/runs/)，开箱即复算。
 
 ---
 
-## 🏆 官方 12 模型六维总榜
+## 🏆 官方 17 模型六维总榜
 
 > **离线 1 秒一键复算本表**：`dojo-bench score --runs-root results/runs --format markdown`
 
@@ -67,17 +67,22 @@
 | **1** | **Auriga-Atom (Ours)** (`auriga_atom`) | VLA | **45.97** | **28.57** | **31.23** | **65.21** | **43.19 ± 3.91** | **74.54 ± 4.66** | **42.34** | **48.75** | **35.93** |
 | **2** | **Wall-OSS** (`wall_oss`) | VLA | **38.95** | **28.57** | 28.12 | 55.82 | 41.53 ± 3.06 | 64.93 ± 1.39 | 25.77 | 35.27 | 16.28 |
 | **3** | **Rex-M1-preview** (`rex_m1`) | VLA | **32.44** | 25.00 | 19.40 | 47.23 | 34.78 ± 0.84 | 68.86 ± 4.99 | 16.29 | 26.43 | 6.15 |
-| **4** | **Simate-beta** (`simate_beta`) | VLA | **29.62** | 19.05 | 21.24 | 50.84 | 31.78 ± 1.88 | 44.56 ± 4.07 | 15.60 | 25.98 | 5.22 |
-| **5** | **WorldScape-2.5** (`wsp25`) | WAM | **28.78** | 26.19 | 24.22 | 43.44 | 27.72 ± 1.34 | 41.78 ± 4.32 | 14.93 | 22.50 | 7.36 |
-| **6** | **VPP2** (`vpp2`) | WAM | **26.76** | 22.62 | 9.49 | 51.19 | 26.94 ± 0.20 | 37.15 ± 1.25 | 17.39 | 29.82 | 4.95 |
-| **7** | **Awomo-0.5** (`awomo05`) | WAM | **26.50** | 23.81 | 20.86 | 47.27 | 22.86 ± 1.25 | 19.56 ± 2.09 | 19.59 | 31.07 | 8.10 |
-| **8** | **Era0-5B** (`era0_5b`) | VLA | **26.08** | 23.81 | 20.63 | 37.73 | 25.58 ± 2.42 | 30.09 ± 2.51 | 19.94 | 29.82 | 10.05 |
-| **9** | **Bagel-1** (`bagel1`) | WAM | **24.36** | 21.43 | 11.55 | 45.47 | 22.33 ± 0.88 | 29.86 ± 1.20 | 17.02 | 28.93 | 5.11 |
-| **10** | **SANA-Robot-AR** (`sana_robot_ar`) | WAM | **23.09** | 23.81 | 21.28 | 45.46 | 15.72 ± 0.42 | 3.94 ± 3.43 | 17.08 | 29.73 | 4.42 |
-| **11** | **HWM-0** (`hwm0`) | WAM | **22.96** | 20.24 | 18.54 | 39.13 | 20.08 ± 1.30 | 28.59 ± 1.00 | 12.57 | 20.27 | 4.88 |
-| **12** | **GigaBrain-0.8** (`gigabrain08`) | WAM | **22.01** | 22.62 | 16.44 | 33.50 | 17.36 ± 1.46 | 22.34 ± 1.45 | 18.95 | 18.75 | 19.14 |
+| **4** | **InternW0-Delta** (`internw0_delta`) | WAM | **31.84** | 27.38 | 26.82 | 45.55 | 28.33 ± 2.00 | 48.61 ± 4.69 | 20.77 | 32.68 | 8.86 |
+| **5** | **Simate-beta** (`simate_beta`) | VLA | **29.62** | 19.05 | 21.24 | 50.84 | 31.78 ± 1.88 | 44.56 ± 4.07 | 15.60 | 25.98 | 5.22 |
+| **6** | **WorldScape-2.5** (`wsp25`) | WAM | **28.78** | 26.19 | 24.22 | 43.44 | 27.72 ± 1.34 | 41.78 ± 4.32 | 14.93 | 22.50 | 7.36 |
+| **7** | **Meituan-Robotics-0** (`meituan_robotics_0`) | VLA | **27.41** | 21.43 | 13.14 | 43.79 | 29.28 ± 0.81 | 38.43 ± 1.78 | 22.88 | 33.93 | 11.84 |
+| **8** | **VPP2** (`vpp2`) | WAM | **26.76** | 22.62 | 9.49 | 51.19 | 26.94 ± 0.20 | 37.15 ± 1.25 | 17.39 | 29.82 | 4.95 |
+| **9** | **Awomo-0.5** (`awomo05`) | WAM | **26.50** | 23.81 | 20.86 | 47.27 | 22.86 ± 1.25 | 19.56 ± 2.09 | 19.59 | 31.07 | 8.10 |
+| **10** | **Era0-5B** (`era0_5b`) | VLA | **26.08** | 23.81 | 20.63 | 37.73 | 25.58 ± 2.42 | 30.09 ± 2.51 | 19.94 | 29.82 | 10.05 |
+| **11** | **Bagel-1** (`bagel1`) | WAM | **24.36** | 21.43 | 11.55 | 45.47 | 22.33 ± 0.88 | 29.86 ± 1.20 | 17.02 | 28.93 | 5.11 |
+| **12** | **PhysBrain-1.5-VLA-3B** (`physbrain_1_5`) | VLA | **23.47** | 17.86 | 19.21 | 41.18 | 20.44 ± 1.26 | 14.47 ± 2.32 | 20.98 | 32.95 | 9.01 |
+| **13** | **SANA-Robot-AR** (`sana_robot_ar`) | WAM | **23.09** | 23.81 | 21.28 | 45.46 | 15.72 ± 0.42 | 3.94 ± 3.43 | 17.08 | 29.73 | 4.42 |
+| **14** | **HWM-0** (`hwm0`) | WAM | **22.96** | 20.24 | 18.54 | 39.13 | 20.08 ± 1.30 | 28.59 ± 1.00 | 12.57 | 20.27 | 4.88 |
+| **15** | **GigaBrain-0.8** (`gigabrain08`) | WAM | **22.01** | 22.62 | 16.44 | 33.50 | 17.36 ± 1.46 | 22.34 ± 1.45 | 18.95 | 18.75 | 19.14 |
+| **16** | **DM0.5-MEM** (`dm05_mem`) | VLA | **21.66** | 15.48 | 11.32 | 37.06 | 25.69 ± 0.76 | 22.34 ± 4.28 | 17.85 | 31.34 | 4.37 |
+| **17** | **Pi0.5 (RoboDojo)** (`pi05_robodojo_60k`) | VLA | **21.65** | 14.29 | 12.13 | 42.39 | 23.47 ± 1.76 | 20.60 ± 2.44 | 15.10 | 22.05 | 8.15 |
 
-> *说明*：全部 12 个模型均在 `220/220` Track I 核心（零准备剔除）、`238/240` Track II Full-Prompt 空间精度、`3 × 50` Track III 长程、`50` 放松版主动双臂与 `3 × 108` Track IV 视觉压力测试的共同清洁分母上评分。
+> *说明*：全部 17 个模型均在 `220/220` Track I 核心（零准备剔除）、`238/240` Track II Full-Prompt 空间精度、`3 × 50` Track III 长程、`50` 放松版主动双臂与 `3 × 108` Track IV 视觉压力测试的共同清洁分母上评分。
 
 <details>
 <summary><b>📊 展开查看 12 模型六维能力雷达与总榜可视化</b></summary>
@@ -103,7 +108,7 @@ pip install -e .
 # 校验 718 设置清单
 dojo-bench validate
 
-# 一键复算 12 模型六维主榜（< 1s）
+# 一键复算 17 模型六维主榜（< 1s）
 dojo-bench score --runs-root results/runs --format markdown
 
 # 单模型独立计分（无需任何参考模型）
